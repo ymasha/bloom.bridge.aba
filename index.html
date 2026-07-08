@@ -8,8 +8,6 @@
       name="description"
       content="Compassionate ABA therapy services for children and families, with individualized support, parent collaboration, and practical care plans from Bloom Bridge ABA Services."
     />
-    <link rel="icon" type="image/svg+xml" href="favicon.svg" />
-    <link rel="shortcut icon" href="favicon.svg" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -21,32 +19,58 @@
   <body>
     <header class="site-header">
       <div class="container nav">
-        <a class="brand" href="#top">
-          <img
-            class="brand-logo"
-            src="logo-bloom-bridge-new.png"
-            alt="Bloom Bridge ABA Services logo"
-          />
-          <span class="brand-text">Bloom Bridge ABA Services</span>
-        </a>
+        <div class="header-left">
+          <a class="brand" href="#top">
+            <img
+              class="brand-logo"
+              src="logo-bloom-bridge-new.png"
+              alt="Bloom Bridge ABA Services logo"
+            />
+            <span class="brand-text">Bloom Bridge ABA Services</span>
+          </a>
+        </div>
 
         <div class="nav-tools">
+          <div class="header-contact" aria-label="Primary contact details">
+            <a href="tel:+17328608100">(732) 860-8100</a>
+            <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
+            <div class="social-links header-social">
+              <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
+                <img class="social-icon" src="social-facebook-kids.png" alt="" aria-hidden="true" />
+                <span class="visually-hidden">Facebook</span>
+              </a>
+              <a href="https://www.instagram.com/bloombridgeaba?igsh=dnd4dDFrcmk2Y2pi&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram">
+                <img class="social-icon" src="social-instagram-kids.png" alt="" aria-hidden="true" />
+                <span class="visually-hidden">Instagram</span>
+              </a>
+              <a href="https://www.linkedin.com/company/bloom-bridge-aba-services/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                <img class="social-icon" src="social-linkedin-kids.png" alt="" aria-hidden="true" />
+                <span class="visually-hidden">LinkedIn</span>
+              </a>
+            </div>
+            <label class="language-switcher" for="language-select">
+              <span data-i18n="language.label">Language</span>
+              <select id="language-select" aria-label="Select language">
+                <option value="en">English</option>
+                <option value="es">Español</option>
+                <option value="ru">Русский</option>
+              </select>
+            </label>
+          </div>
+
           <nav class="nav-links" aria-label="Primary navigation">
-            <a href="#services" data-i18n="nav.services">Services</a>
             <a href="#about" data-i18n="nav.about">About</a>
-            <a href="#process" data-i18n="nav.process">Process</a>
+            <a href="#partners" data-i18n="nav.partners">Partners</a>
+            <a href="#services" data-i18n="nav.services">Services</a>
             <a href="#careers" data-i18n="nav.careers">Careers</a>
             <a href="#contact" data-i18n="nav.contact">Contact</a>
+            <a href="#faqs" data-i18n="nav.faq">General FAQs</a>
+            <a
+              class="nav-intake-link"
+              href="#intake"
+              data-i18n="hero.ctaIntake"
+            >Start Intake Form</a>
           </nav>
-
-          <label class="language-switcher" for="language-select">
-            <span data-i18n="language.label">Language</span>
-            <select id="language-select" aria-label="Select language">
-              <option value="en">English</option>
-              <option value="es">Español</option>
-              <option value="ru">Русский</option>
-            </select>
-          </label>
         </div>
       </div>
     </header>
@@ -65,10 +89,6 @@
             <div class="hero-actions">
               <a class="button button-primary" href="#contact" data-i18n="hero.ctaPrimary">Contact Us</a>
               <a class="button button-secondary" href="#locations" data-i18n="hero.ctaSecondary">Our Locations</a>
-            </div>
-            <div class="hero-contact-strip" aria-label="Primary contact details">
-              <a href="tel:+17328608100">(732) 860-8100</a>
-              <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
             </div>
           </div>
 
@@ -95,6 +115,244 @@
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+      <section class="section" id="about">
+        <div class="container split-layout">
+          <div class="about-intro">
+            <p class="eyebrow" data-i18n="about.eyebrow">About</p>
+            <h2 data-i18n="about.title">Our Mission and Values</h2>
+            <div class="about-toggle" role="tablist" aria-label="About content sections">
+              <button class="about-tab is-active" type="button" role="tab" aria-selected="true" data-about-tab="about-us" data-i18n="about.tabAbout">
+                About Us
+              </button>
+              <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="our-team" data-i18n="about.tabTeam">
+                Our Team
+              </button>
+            </div>
+            <figure class="about-portrait">
+              <span class="portrait-doodle doodle-sun" aria-hidden="true"></span>
+              <span class="portrait-doodle doodle-flower" aria-hidden="true"></span>
+              <span class="portrait-doodle doodle-star" aria-hidden="true"></span>
+              <img src="founders-bloom-bridge.jpg" alt="Founders of Bloom Bridge ABA Services" />
+              <figcaption data-i18n="about.caption">The founding team of Bloom Bridge ABA Services</figcaption>
+            </figure>
+          </div>
+
+          <div class="about-panel-wrap">
+            <div class="about-panel is-active" data-about-panel="about-us" role="tabpanel">
+              <div class="body-copy">
+                <p data-i18n="about.text1">
+                  Bloom Bridge ABA was founded by women who understand, both personally and
+                  professionally, how overwhelming it can feel when a family is searching for
+                  the right support. Their own experiences navigating family needs showed them
+                  how hard it can be to find ABA services that are compassionate, responsive,
+                  and truly centered on the child.
+                </p>
+                <p data-i18n="about.text2">
+                  That journey inspired them to create an agency where parents feel heard,
+                  guided, and supported from the very first conversation. Through
+                  individualized, evidence-based ABA services, Bloom Bridge ABA helps families
+                  build meaningful bridges to growth, independence, and lasting success.
+                </p>
+              </div>
+            </div>
+
+            <div class="about-panel" data-about-panel="our-team" role="tabpanel" hidden>
+              <div class="card-grid about-team-grid">
+                <article class="service-card team-card">
+                  <span class="partner-kicker" data-i18n="about.teamCard1Label">Clinical Leadership</span>
+                  <h3 data-i18n="about.teamCard1Title">Experienced Clinical Director</h3>
+                  <p data-i18n="about.teamCard1Text">
+                    Our experienced Clinical Director helps guide quality care, treatment
+                    planning, supervision, and meaningful progress for every child and family
+                    we serve.
+                  </p>
+                </article>
+                <article class="service-card team-card">
+                  <span class="partner-kicker" data-i18n="about.teamCard2Label">Clinical Team</span>
+                  <h3 data-i18n="about.teamCard2Title">BCBAs Who Lead With Expertise and Care</h3>
+                  <p data-i18n="about.teamCard2Text">
+                    Our BCBAs provide assessment, program development, family collaboration,
+                    and ongoing clinical oversight to make sure support stays individualized
+                    and effective.
+                  </p>
+                </article>
+                <article class="service-card team-card">
+                  <span class="partner-kicker" data-i18n="about.teamCard3Label">Direct Support</span>
+                  <h3 data-i18n="about.teamCard3Title">Dedicated RBTs and BTs</h3>
+                  <p data-i18n="about.teamCard3Text">
+                    Our Registered Behavior Technicians and Behavior Technicians bring
+                    patience, consistency, and compassion into each session while helping
+                    children build skills in everyday life.
+                  </p>
+                </article>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section section-soft" id="faqs">
+        <div class="container">
+          <div class="section-heading">
+            <p class="eyebrow" data-i18n="nav.faq">General FAQs</p>
+            <h2 data-i18n="about.tabFaq">General FAQs</h2>
+          </div>
+          <div class="card-grid about-team-grid">
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq1Title">I’m interested in services. What are the next steps?</h3>
+              <p data-i18n="about.faq1Text">
+                Give us a call or send us an email. We will follow up promptly, learn more
+                about your child, and talk through whether our clinical experience is a
+                strong fit for your family. If it is, we can schedule an initial consultation.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq2Title">Do you take insurance?</h3>
+              <p data-i18n="about.faq2Text">
+                Yes. We work with major private insurance plans and Medicaid coverage for
+                families in New Jersey. Benefits, authorization requirements, and coverage
+                details can vary by plan, and we can help you understand what to expect
+                before services begin.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq4Title">What ages do you work with?</h3>
+              <p data-i18n="about.faq4Text">
+                We primarily support young children, beginning around 18 months through the
+                elementary years. In some cases, we also continue working with older children
+                based on their clinical needs and history of services.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq5Title">Where do you provide services?</h3>
+              <p data-i18n="about.faq5Text">
+                Services may be provided in clinic and in the home, depending on the child’s
+                needs, goals, and service plan.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq6Title">Do you offer weekend sessions?</h3>
+              <p data-i18n="about.faq6Text">
+                Sometimes, depending on therapist availability. Most services take place
+                Monday through Friday, but we can discuss whether weekend options may be
+                available for your family.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq7Title">Will you collaborate with my child’s other providers, and how long do services usually last?</h3>
+              <p data-i18n="about.faq7Text">
+                Yes. We welcome collaboration with occupational therapists, speech
+                therapists, schools, and other providers involved in your child’s care. The
+                length of ABA services varies, but intensive support often continues for
+                several years and may be reduced as children gain skills and move into more
+                independent settings.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq8Title">How do you decide which goals to work on with my child?</h3>
+              <p data-i18n="about.faq8Text">
+                Goals come from several places: our initial assessment, conversations with
+                your family, and direct observation of how your child moves through daily
+                routines and environments. We focus on areas of greatest need while also
+                building on strengths and practical family priorities.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq9Title">Twenty to thirty hours a week sounds like a lot. Is that too much for a young child?</h3>
+              <p data-i18n="about.faq9Text">
+                We understand that those numbers can feel overwhelming at first. Therapy
+                hours are built gradually, and sessions are designed to feel engaging,
+                playful, and natural. Daily routines, play, meals, and community-based
+                learning can all be part of meaningful skill development.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq10Title">My child was just diagnosed. What should we do next?</h3>
+              <p data-i18n="about.faq10Text">
+                Please reach out to us. We can help you understand your ABA options, review
+                insurance questions, and schedule a time to meet your family and talk through
+                what the first steps of support may look like.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq11Title">How soon can the assessment begin after the initial meeting?</h3>
+              <p data-i18n="about.faq11Text">
+                In many cases, an assessment can begin within about two weeks. Timing may
+                depend on scheduling and, when applicable, how quickly assessment hours are
+                authorized by your insurance plan.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq12Title">What happens during the assessment?</h3>
+              <p data-i18n="about.faq12Text">
+                A BCBA will begin by getting to know your child through play, positive
+                reinforcement, observation, and conversation with you. From that process, we
+                identify strengths, needs, and recommended goals that can guide a thoughtful
+                treatment plan.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq13Title">Once services are approved, when do intensive hours begin?</h3>
+              <p data-i18n="about.faq13Text">
+                After approval, services usually begin gradually. We often start with a
+                smaller schedule and build up over time so your child can become comfortable
+                with the structure and your family can adjust at a steady, supportive pace.
+              </p>
+            </article>
+            <article class="service-card team-card faq-card">
+              <h3 data-i18n="about.faq14Title">If we do not have ABA benefits, can we still pay privately?</h3>
+              <p data-i18n="about.faq14Text">
+                Yes. We do accept private-pay families. Because full ABA programs can be a
+                significant investment, we also encourage families to review coverage options
+                with our insurance support resource whenever that may be helpful.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section class="section partners-section" id="partners">
+        <div class="container">
+          <article class="service-card featured-partner-card">
+            <img
+              class="featured-partner-photo"
+              src="yevgeniya-portrait.jpg"
+              alt="Yevgeniya Peskova"
+            />
+            <div class="featured-partner-copy">
+              <span class="partner-kicker" data-i18n="partners.featuredLabel">Featured Partner</span>
+              <h3 data-i18n="partners.featuredName">Yevgeniya Peskova</h3>
+              <p class="featured-partner-credentials" data-i18n="partners.featuredCredentials">
+                OTR/L · IBCLC · Functional Medicine Practitioner
+              </p>
+              <p data-i18n="partners.featuredText1">
+                Yevgeniya holds a Master's in Occupational Therapy, is an International
+                Board Certified Lactation Consultant, and practices functional medicine.
+              </p>
+              <p data-i18n="partners.featuredText2">
+                Her rare combination of specialties helps her identify connections many
+                clinicians miss, from tongue tie that affects feeding, to sensory challenges
+                that disrupt sleep, to hormone imbalances that can show up as parenting
+                burnout.
+              </p>
+              <p data-i18n="partners.featuredText3">
+                She has been a tongue-tie specialist for more than a decade and is the
+                creator of Oropelvicular Therapy™, a trademarked framework that maps the
+                functional connection from the mouth through the core and pelvic floor.
+                She quite literally wrote the book on it.
+              </p>
+              <a
+                class="button button-secondary featured-partner-link"
+                href="https://totville.com/"
+                target="_blank"
+                rel="noreferrer"
+                data-i18n="partners.featuredCta"
+              >Visit Website</a>
+            </div>
+          </article>
         </div>
       </section>
 
@@ -136,64 +394,6 @@
               <p data-i18n="services.item4Text">
                 Coordination and practical strategies that help children generalize skills
                 across settings.
-              </p>
-            </article>
-          </div>
-        </div>
-      </section>
-
-      <section class="section" id="about">
-        <div class="container split-layout">
-          <div>
-            <p class="eyebrow" data-i18n="about.eyebrow">About</p>
-            <h2 data-i18n="about.title">Evidence-based care delivered with empathy</h2>
-          </div>
-          <div class="body-copy">
-            <p data-i18n="about.text1">
-              Bloom Bridge ABA Services is built around a simple idea: meaningful progress
-              happens when clinical expertise and family partnership work together. We focus
-              on goals that matter in everyday life, from communication and routines to
-              confidence and independence.
-            </p>
-            <p data-i18n="about.text2">
-              Every child receives an individualized plan shaped by assessment data,
-              caregiver insight, and realistic priorities. That means support is not only
-              effective, but sustainable for the people using it every day.
-            </p>
-          </div>
-        </div>
-      </section>
-
-      <section class="section section-accent" id="process">
-        <div class="container">
-          <div class="section-heading">
-            <p class="eyebrow" data-i18n="process.eyebrow">How It Works</p>
-            <h2 data-i18n="process.title">A clear process from first call to ongoing support</h2>
-          </div>
-
-          <div class="steps">
-            <article class="step-card">
-              <span class="step-number">01</span>
-              <h3 data-i18n="process.step1Title">Intro Consultation</h3>
-              <p data-i18n="process.step1Text">
-                We start with a conversation about your child’s needs, your goals, and what
-                support would be most helpful.
-              </p>
-            </article>
-            <article class="step-card">
-              <span class="step-number">02</span>
-              <h3 data-i18n="process.step2Title">Assessment &amp; Planning</h3>
-              <p data-i18n="process.step2Text">
-                We complete assessments and create a plan with clear priorities, practical
-                strategies, and measurable outcomes.
-              </p>
-            </article>
-            <article class="step-card">
-              <span class="step-number">03</span>
-              <h3 data-i18n="process.step3Title">Therapy &amp; Family Collaboration</h3>
-              <p data-i18n="process.step3Text">
-                Ongoing services combine direct support, caregiver coaching, and regular
-                check-ins to keep progress aligned with real life.
               </p>
             </article>
           </div>
@@ -255,9 +455,18 @@
               <div class="contact-item">
                 <span data-i18n="contact.social">Social Media</span>
                 <div class="social-links">
-                  <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer">Facebook</a>
-                  <a href="https://www.instagram.com/bloombridgeaba?igsh=dnd4dDFrcmk2Y2pi&utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
-                  <a href="https://www.linkedin.com/company/bloom-bridge-aba-services/" target="_blank" rel="noreferrer">LinkedIn</a>
+                  <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
+                    <img class="social-icon" src="social-facebook-kids.png" alt="" aria-hidden="true" />
+                    <span class="visually-hidden">Facebook</span>
+                  </a>
+                  <a href="https://www.instagram.com/bloombridgeaba?igsh=dnd4dDFrcmk2Y2pi&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram">
+                    <img class="social-icon" src="social-instagram-kids.png" alt="" aria-hidden="true" />
+                    <span class="visually-hidden">Instagram</span>
+                  </a>
+                  <a href="https://www.linkedin.com/company/bloom-bridge-aba-services/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+                    <img class="social-icon" src="social-linkedin-kids.png" alt="" aria-hidden="true" />
+                    <span class="visually-hidden">LinkedIn</span>
+                  </a>
                 </div>
               </div>
             </div>
@@ -306,6 +515,29 @@
               This form opens your email app with the details filled in so you can send the inquiry directly.
             </p>
           </form>
+
+        </div>
+      </section>
+
+      <section class="section section-soft" id="intake">
+        <div class="container">
+          <div class="contact-card intake-card">
+            <div class="intake-card-header">
+              <h3 data-i18n="intake.title">Start Your Intake Form</h3>
+            </div>
+            <p class="form-note" data-i18n="intake.text">
+              You can complete the intake form right here to get started.
+            </p>
+            <div class="intake-frame-wrap">
+              <iframe
+                class="intake-frame"
+                src="https://members.centralreach.com/?public=true#forms/form?id=D7E47AA1-684B-404D-B0B0-7EF7BC153191"
+                title="Bloom Bridge ABA Services intake form"
+                loading="lazy"
+                referrerpolicy="strict-origin-when-cross-origin"
+              ></iframe>
+            </div>
+          </div>
         </div>
       </section>
 
@@ -324,26 +556,6 @@
             <article class="service-card">
               <h3 data-i18n="locations.office1Title">Main Office</h3>
               <p data-i18n="locations.office1Text">335 US Highway 9<br />Manalapan, NJ 07726</p>
-            </article>
-            <article class="service-card location-map-card">
-              <div class="location-map-header">
-                <h3 data-i18n="locations.mapTitle">Find Us on the Map</h3>
-                <a
-                  class="location-directions"
-                  href="https://www.google.com/maps/search/?api=1&query=335+US+Highway+9+Manalapan+NJ+07726"
-                  target="_blank"
-                  rel="noreferrer"
-                  data-i18n="locations.directions"
-                >Get Directions</a>
-              </div>
-              <div class="location-map-frame">
-                <iframe
-                  title="Map for Bloom Bridge ABA Services"
-                  src="https://maps.google.com/maps?q=335%20US%20Highway%209%20Manalapan%2C%20NJ%2007726&z=15&output=embed"
-                  loading="lazy"
-                  referrerpolicy="no-referrer-when-downgrade"
-                ></iframe>
-              </div>
             </article>
           </div>
         </div>
@@ -371,9 +583,18 @@
           <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
           <p data-i18n="footer.address">335 US Highway 9, Manalapan, NJ 07726</p>
           <div class="footer-social">
-            <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer">Facebook</a>
-            <a href="https://www.instagram.com/bloombridgeaba?igsh=dnd4dDFrcmk2Y2pi&utm_source=qr" target="_blank" rel="noreferrer">Instagram</a>
-            <a href="https://www.linkedin.com/company/bloom-bridge-aba-services/" target="_blank" rel="noreferrer">LinkedIn</a>
+            <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
+              <img class="social-icon" src="social-facebook-kids.png" alt="" aria-hidden="true" />
+              <span class="visually-hidden">Facebook</span>
+            </a>
+            <a href="https://www.instagram.com/bloombridgeaba?igsh=dnd4dDFrcmk2Y2pi&utm_source=qr" target="_blank" rel="noreferrer" aria-label="Instagram">
+              <img class="social-icon" src="social-instagram-kids.png" alt="" aria-hidden="true" />
+              <span class="visually-hidden">Instagram</span>
+            </a>
+            <a href="https://www.linkedin.com/company/bloom-bridge-aba-services/" target="_blank" rel="noreferrer" aria-label="LinkedIn">
+              <img class="social-icon" src="social-linkedin-kids.png" alt="" aria-hidden="true" />
+              <span class="visually-hidden">LinkedIn</span>
+            </a>
           </div>
         </div>
       </div>

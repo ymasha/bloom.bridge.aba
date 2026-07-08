@@ -7,11 +7,12 @@ const translations = {
     },
     language: { label: "Language" },
     nav: {
+      partners: "Partners",
       services: "Services",
       about: "About",
-      process: "Process",
       careers: "Careers",
       contact: "Contact",
+      faq: "General FAQs",
     },
     hero: {
       eyebrow: "Bloom Bridge ABA Services",
@@ -19,6 +20,7 @@ const translations = {
       text:
         "We provide individualized Applied Behavior Analysis services designed to help children build meaningful skills through structured care, family partnership, and practical treatment planning.",
       ctaPrimary: "Contact Us",
+      ctaIntake: "Start Intake Form",
       ctaSecondary: "Our Locations",
       panelTitle: "What families can expect",
       assessmentLabel: "Assessment",
@@ -29,6 +31,39 @@ const translations = {
       collaborationText: "Parent guidance with consistent communication",
       quote:
         "We're here to help families understand the next step, ask questions, and get connected to care with confidence.",
+    },
+    partners: {
+      eyebrow: "Partners",
+      title: "Working together to support children across settings",
+      text:
+        "We value strong collaboration with the professionals, schools, and community programs that help children and families thrive.",
+      item1Label: "Medical",
+      item1Title: "Pediatricians & Referring Providers",
+      item1Text:
+        "We coordinate with medical and developmental providers so families receive consistent, informed support.",
+      item2Label: "Education",
+      item2Title: "Schools & Early Childhood Programs",
+      item2Text:
+        "Collaboration with teachers and school teams helps children generalize skills across learning environments.",
+      item3Label: "Community",
+      item3Title: "Community-Based Support Teams",
+      item3Text:
+        "We work with community programs and family resources that strengthen everyday routines and participation.",
+      item4Label: "Families",
+      item4Title: "Parent & Caregiver Partnerships",
+      item4Text:
+        "Family collaboration remains the foundation of treatment planning, progress tracking, and long-term success.",
+      featuredLabel: "Featured Partner",
+      featuredName: "Yevgeniya Peskova",
+      featuredCredentials:
+        "OTR/L · IBCLC · Functional Medicine Practitioner",
+      featuredText1:
+        "Yevgeniya holds a Master's in Occupational Therapy, is an International Board Certified Lactation Consultant, and practices functional medicine.",
+      featuredText2:
+        "Her rare combination of specialties helps her identify connections many clinicians miss, from tongue tie that affects feeding, to sensory challenges that disrupt sleep, to hormone imbalances that can show up as parenting burnout.",
+      featuredText3:
+        "She has been a tongue-tie specialist for more than a decade and is the creator of Oropelvicular Therapy™, a trademarked framework that maps the functional connection from the mouth through the core and pelvic floor. She quite literally wrote the book on it.",
+      featuredCta: "Visit Website",
     },
     services: {
       eyebrow: "Services",
@@ -63,24 +98,71 @@ const translations = {
     },
     about: {
       eyebrow: "About",
-      title: "Evidence-based care delivered with empathy",
+      title: "Our Mission and Values",
+      tabAbout: "About Us",
+      tabTeam: "Our Team",
+      tabFaq: "General FAQs",
+      caption: "The founding team of Bloom Bridge ABA Services",
       text1:
-        "Bloom Bridge ABA Services is built around a simple idea: meaningful progress happens when clinical expertise and family partnership work together. We focus on goals that matter in everyday life, from communication and routines to confidence and independence.",
+        "Bloom Bridge ABA was founded by women who understand, both personally and professionally, how overwhelming it can feel when a family is searching for the right support. Their own experiences navigating family needs showed them how hard it can be to find ABA services that are compassionate, responsive, and truly centered on the child.",
       text2:
-        "Every child receives an individualized plan shaped by assessment data, caregiver insight, and realistic priorities. That means support is not only effective, but sustainable for the people using it every day.",
-    },
-    process: {
-      eyebrow: "How It Works",
-      title: "A clear process from first call to ongoing support",
-      step1Title: "Intro Consultation",
-      step1Text:
-        "We start with a conversation about your child's needs, your goals, and what support would be most helpful.",
-      step2Title: "Assessment & Planning",
-      step2Text:
-        "We complete assessments and create a plan with clear priorities, practical strategies, and measurable outcomes.",
-      step3Title: "Therapy & Family Collaboration",
-      step3Text:
-        "Ongoing services combine direct support, caregiver coaching, and regular check-ins to keep progress aligned with real life.",
+        "That journey inspired them to create an agency where parents feel heard, guided, and supported from the very first conversation. Through individualized, evidence-based ABA services, Bloom Bridge ABA helps families build meaningful bridges to growth, independence, and lasting success.",
+      teamCard1Label: "Clinical Leadership",
+      teamCard1Title: "Experienced Clinical Director",
+      teamCard1Text:
+        "Our experienced Clinical Director helps guide quality care, treatment planning, supervision, and meaningful progress for every child and family we serve.",
+      teamCard2Label: "Clinical Team",
+      teamCard2Title: "BCBAs Who Lead With Expertise and Care",
+      teamCard2Text:
+        "Our BCBAs provide assessment, program development, family collaboration, and ongoing clinical oversight to make sure support stays individualized and effective.",
+      teamCard3Label: "Direct Support",
+      teamCard3Title: "Dedicated RBTs and BTs",
+      teamCard3Text:
+        "Our Registered Behavior Technicians and Behavior Technicians bring patience, consistency, and compassion into each session while helping children build skills in everyday life.",
+      faq1Title: "I'm interested in services. What are the next steps?",
+      faq1Text:
+        "You can start by completing our intake form, giving us a call, or sending us an email. We will follow up promptly, learn more about your child, and talk through whether our clinical experience is a strong fit for your family. If it is, we can schedule an initial consultation.",
+      faq2Title: "Do you take insurance?",
+      faq2Text:
+        "Yes. We work with major private insurance plans and Medicaid coverage for families in New Jersey. Benefits, authorization requirements, and coverage details can vary by plan, and we can help you understand what to expect before services begin.",
+      faq3Title: "Can you help us understand our insurance benefits?",
+      faq3Text:
+        "Yes. We work with an insurance specialist who can review your policy, explain what reimbursement may look like, and help with pre-authorization requirements when your plan calls for them.",
+      faq4Title: "What ages do you work with?",
+      faq4Text:
+        "We primarily support young children, beginning around 18 months through the elementary years. In some cases, we also continue working with older children based on their clinical needs and history of services.",
+      faq5Title: "Where do you provide services?",
+      faq5Text:
+        "Services may be provided in clinic and in the home, depending on the child's needs, goals, and service plan.",
+      faq6Title: "Do you offer weekend sessions?",
+      faq6Text:
+        "Sometimes, depending on therapist availability. Most services take place Monday through Friday, but we can discuss whether weekend options may be available for your family.",
+      faq7Title:
+        "Will you collaborate with my child's other providers, and how long do services usually last?",
+      faq7Text:
+        "Yes. We welcome collaboration with occupational therapists, speech therapists, schools, and other providers involved in your child's care. The length of ABA services varies, but intensive support often continues for several years and may be reduced as children gain skills and move into more independent settings.",
+      faq8Title: "How do you decide which goals to work on with my child?",
+      faq8Text:
+        "Goals come from several places: our initial assessment, conversations with your family, and direct observation of how your child moves through daily routines and environments. We focus on areas of greatest need while also building on strengths and practical family priorities.",
+      faq9Title:
+        "Twenty to thirty hours a week sounds like a lot. Is that too much for a young child?",
+      faq9Text:
+        "We understand that those numbers can feel overwhelming at first. Therapy hours are built gradually, and sessions are designed to feel engaging, playful, and natural. Daily routines, play, meals, and community-based learning can all be part of meaningful skill development.",
+      faq10Title: "My child was just diagnosed. What should we do next?",
+      faq10Text:
+        "Please reach out to us. We can help you understand your ABA options, review insurance questions, and schedule a time to meet your family and talk through what the first steps of support may look like.",
+      faq11Title: "How soon can the assessment begin after the initial meeting?",
+      faq11Text:
+        "In many cases, an assessment can begin within about two weeks. Timing may depend on scheduling and, when applicable, how quickly assessment hours are authorized by your insurance plan.",
+      faq12Title: "What happens during the assessment?",
+      faq12Text:
+        "A BCBA will begin by getting to know your child through play, positive reinforcement, observation, and conversation with you. From that process, we identify strengths, needs, and recommended goals that can guide a thoughtful treatment plan.",
+      faq13Title: "Once services are approved, when do intensive hours begin?",
+      faq13Text:
+        "After approval, services usually begin gradually. We often start with a smaller schedule and build up over time so your child can become comfortable with the structure and your family can adjust at a steady, supportive pace.",
+      faq14Title: "If we do not have ABA benefits, can we still pay privately?",
+      faq14Text:
+        "Yes. We do accept private-pay families. Because full ABA programs can be a significant investment, we also encourage families to review coverage options with our insurance support resource whenever that may be helpful.",
     },
     careers: {
       eyebrow: "Careers",
@@ -126,6 +208,11 @@ const translations = {
       note:
         "This form opens your email app with the details filled in so you can send the inquiry directly.",
     },
+    intake: {
+      title: "Start Your Intake Form",
+      text:
+        "You can complete the intake form right here to get started.",
+    },
     locations: {
       eyebrow: "Locations",
       title: "Service areas for Bloom Bridge ABA Services",
@@ -133,8 +220,6 @@ const translations = {
         "Add one or more office locations or service regions here so families can quickly see where support is available.",
       office1Title: "Main Office",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
-      mapTitle: "Find Us on the Map",
-      directions: "Get Directions",
     },
     footer: {
       about:
@@ -152,11 +237,12 @@ const translations = {
     },
     language: { label: "Idioma" },
     nav: {
+      partners: "Socios",
       services: "Servicios",
       about: "Nosotros",
-      process: "Proceso",
       careers: "Carreras",
       contact: "Contacto",
+      faq: "Preguntas frecuentes",
     },
     hero: {
       eyebrow: "Bloom Bridge ABA Services",
@@ -164,6 +250,7 @@ const translations = {
       text:
         "Brindamos servicios individualizados de Análisis Conductual Aplicado para ayudar a los niños a desarrollar habilidades significativas mediante atención estructurada, colaboración familiar y planes de tratamiento prácticos.",
       ctaPrimary: "Contáctenos",
+      ctaIntake: "Comenzar formulario",
       ctaSecondary: "Ubicaciones",
       panelTitle: "Lo que las familias pueden esperar",
       assessmentLabel: "Evaluación",
@@ -174,6 +261,39 @@ const translations = {
       collaborationText: "Orientación para padres con comunicación constante",
       quote:
         "Estamos aquí para ayudar a las familias a entender el siguiente paso, hacer preguntas y conectarse con atención con confianza.",
+    },
+    partners: {
+      eyebrow: "Socios",
+      title: "Trabajando juntos para apoyar a los niños en todos los entornos",
+      text:
+        "Valoramos la colaboración sólida con profesionales, escuelas y programas comunitarios que ayudan a niños y familias a prosperar.",
+      item1Label: "Médico",
+      item1Title: "Pediatras y proveedores remitentes",
+      item1Text:
+        "Nos coordinamos con proveedores médicos y del desarrollo para que las familias reciban apoyo consistente e informado.",
+      item2Label: "Educación",
+      item2Title: "Escuelas y programas de primera infancia",
+      item2Text:
+        "La colaboración con maestros y equipos escolares ayuda a los niños a generalizar habilidades en distintos entornos de aprendizaje.",
+      item3Label: "Comunidad",
+      item3Title: "Equipos de apoyo comunitario",
+      item3Text:
+        "Trabajamos con programas comunitarios y recursos familiares que fortalecen las rutinas diarias y la participación.",
+      item4Label: "Familias",
+      item4Title: "Alianzas con padres y cuidadores",
+      item4Text:
+        "La colaboración familiar sigue siendo la base de la planificación del tratamiento, el seguimiento del progreso y el éxito a largo plazo.",
+      featuredLabel: "Socia Destacada",
+      featuredName: "Yevgeniya Peskova",
+      featuredCredentials:
+        "OTR/L · IBCLC · Especialista en Medicina Funcional",
+      featuredText1:
+        "Yevgeniya tiene una maestría en Terapia Ocupacional, es Consultora Internacional Certificada en Lactancia y practica medicina funcional.",
+      featuredText2:
+        "Su combinación poco común de especialidades le permite ver conexiones que muchos clínicos pasan por alto, desde el frenillo lingual que dificulta la alimentación, hasta los retos sensoriales que alteran el sueño, o los desequilibrios hormonales que pueden aparecer como agotamiento parental.",
+      featuredText3:
+        "Ha sido especialista en frenillo lingual durante más de una década y es la creadora de Oropelvicular Therapy™, un marco registrado que describe la conexión funcional desde la boca hasta el core y el suelo pélvico. Literalmente escribió el libro sobre ello.",
+      featuredCta: "Visitar Sitio Web",
     },
     services: {
       eyebrow: "Servicios",
@@ -208,24 +328,71 @@ const translations = {
     },
     about: {
       eyebrow: "Nosotros",
-      title: "Atención basada en evidencia con empatía",
+      title: "Nuestra misión y valores",
+      tabAbout: "Sobre nosotros",
+      tabTeam: "Nuestro equipo",
+      tabFaq: "Preguntas frecuentes",
+      caption: "El equipo fundador de Bloom Bridge ABA Services",
       text1:
-        "Bloom Bridge ABA Services se basa en una idea simple: el progreso significativo ocurre cuando la experiencia clínica y la colaboración familiar trabajan juntas. Nos enfocamos en metas que importan en la vida diaria, desde la comunicación y las rutinas hasta la confianza y la independencia.",
+        "Bloom Bridge ABA fue fundada por mujeres que entienden, tanto a nivel personal como profesional, lo abrumador que puede sentirse para una familia buscar el apoyo adecuado. Sus propias experiencias al enfrentar necesidades familiares les mostraron lo difícil que puede ser encontrar servicios ABA que sean compasivos, receptivos y verdaderamente centrados en el niño.",
       text2:
-        "Cada niño recibe un plan individualizado basado en datos de evaluación, la perspectiva de los cuidadores y prioridades realistas. Eso significa que el apoyo no solo es efectivo, sino también sostenible para quienes lo usan cada día.",
-    },
-    process: {
-      eyebrow: "Cómo Funciona",
-      title: "Un proceso claro desde la primera llamada hasta el apoyo continuo",
-      step1Title: "Consulta Inicial",
-      step1Text:
-        "Comenzamos con una conversación sobre las necesidades de su hijo, sus metas y el tipo de apoyo más útil.",
-      step2Title: "Evaluación y Planificación",
-      step2Text:
-        "Realizamos evaluaciones y creamos un plan con prioridades claras, estrategias prácticas y resultados medibles.",
-      step3Title: "Terapia y Colaboración Familiar",
-      step3Text:
-        "Los servicios continuos combinan apoyo directo, orientación para cuidadores y revisiones regulares para mantener el progreso alineado con la vida real.",
+        "Ese recorrido las inspiró a crear una agencia donde los padres se sientan escuchados, guiados y apoyados desde la primera conversación. A través de servicios ABA individualizados y basados en evidencia, Bloom Bridge ABA ayuda a las familias a construir puentes significativos hacia el crecimiento, la independencia y el éxito duradero.",
+      teamCard1Label: "Liderazgo Clínico",
+      teamCard1Title: "Directora Clínica con Experiencia",
+      teamCard1Text:
+        "Nuestra Directora Clínica con experiencia ayuda a guiar la calidad del cuidado, la planificación del tratamiento, la supervisión y el progreso significativo de cada niño y familia.",
+      teamCard2Label: "Equipo Clínico",
+      teamCard2Title: "BCBAs que lideran con experiencia y cuidado",
+      teamCard2Text:
+        "Nuestros BCBAs brindan evaluación, desarrollo de programas, colaboración con la familia y supervisión clínica continua para que el apoyo siga siendo individualizado y efectivo.",
+      teamCard3Label: "Apoyo Directo",
+      teamCard3Title: "RBTs y BTs dedicados",
+      teamCard3Text:
+        "Nuestros Técnicos Conductuales Registrados y Técnicos Conductuales aportan paciencia, constancia y compasión a cada sesión mientras ayudan a los niños a desarrollar habilidades en la vida diaria.",
+      faq1Title: "Estoy interesado en los servicios. ¿Cuáles son los siguientes pasos?",
+      faq1Text:
+        "Puede comenzar completando nuestro formulario de admisión, llamándonos o enviándonos un correo electrónico. Le responderemos rápidamente, aprenderemos más sobre su hijo y hablaremos sobre si nuestra experiencia clínica es una buena opción para su familia. Si es así, podemos programar una consulta inicial.",
+      faq2Title: "¿Aceptan seguro?",
+      faq2Text:
+        "Sí. Trabajamos con los principales seguros privados y con la cobertura de Medicaid para familias en Nueva Jersey. Los beneficios, los requisitos de autorización y los detalles de cobertura pueden variar según el plan, y podemos ayudarle a entender qué esperar antes de comenzar los servicios.",
+      faq3Title: "¿Pueden ayudarnos a entender nuestros beneficios de seguro?",
+      faq3Text:
+        "Sí. Trabajamos con un especialista en seguros que puede revisar su póliza, explicar cómo podría ser el reembolso y ayudar con los requisitos de preautorización cuando su plan lo solicite.",
+      faq4Title: "¿Con qué edades trabajan?",
+      faq4Text:
+        "Principalmente apoyamos a niños pequeños, comenzando alrededor de los 18 meses hasta los años de escuela primaria. En algunos casos, también continuamos trabajando con niños mayores según sus necesidades clínicas e historial de servicios.",
+      faq5Title: "¿Dónde brindan servicios?",
+      faq5Text:
+        "Los servicios pueden brindarse en la clínica y en el hogar, según las necesidades, metas y plan de servicios del niño.",
+      faq6Title: "¿Ofrecen sesiones los fines de semana?",
+      faq6Text:
+        "A veces, según la disponibilidad del terapeuta. La mayoría de los servicios se realizan de lunes a viernes, pero podemos conversar sobre si hay opciones de fin de semana disponibles para su familia.",
+      faq7Title:
+        "¿Colaborarán con los otros proveedores de mi hijo y cuánto suelen durar los servicios?",
+      faq7Text:
+        "Sí. Damos la bienvenida a la colaboración con terapeutas ocupacionales, terapeutas del habla, escuelas y otros proveedores involucrados en el cuidado de su hijo. La duración de los servicios ABA varía, pero el apoyo intensivo a menudo continúa durante varios años y puede reducirse a medida que los niños desarrollan habilidades y avanzan hacia entornos más independientes.",
+      faq8Title: "¿Cómo deciden qué metas trabajar con mi hijo?",
+      faq8Text:
+        "Las metas surgen de varias fuentes: nuestra evaluación inicial, las conversaciones con su familia y la observación directa de cómo su hijo se desenvuelve en sus rutinas y entornos diarios. Nos enfocamos en las áreas de mayor necesidad mientras también desarrollamos fortalezas y prioridades prácticas para la familia.",
+      faq9Title:
+        "Veinte a treinta horas por semana suena como mucha terapia. ¿Es demasiado para un niño pequeño?",
+      faq9Text:
+        "Entendemos que esa cantidad de horas puede sentirse abrumadora al principio. Las horas se incorporan gradualmente, y las sesiones están diseñadas para sentirse atractivas, naturales y basadas en el juego. Las rutinas diarias, el juego, las comidas y el aprendizaje en la comunidad también pueden formar parte del desarrollo de habilidades.",
+      faq10Title: "A mi hijo le acaban de dar un diagnóstico. ¿Qué debemos hacer ahora?",
+      faq10Text:
+        "Comuníquese con nosotros. Podemos ayudarle a entender sus opciones de ABA, revisar preguntas sobre el seguro y programar un momento para conocer a su familia y conversar sobre cómo podrían verse los primeros pasos de apoyo.",
+      faq11Title: "¿Qué tan pronto puede comenzar la evaluación después de la reunión inicial?",
+      faq11Text:
+        "En muchos casos, la evaluación puede comenzar dentro de aproximadamente dos semanas. El tiempo exacto puede depender de la programación y, cuando corresponda, de la rapidez con la que su plan de seguro autorice las horas de evaluación.",
+      faq12Title: "¿Qué sucede durante la evaluación?",
+      faq12Text:
+        "Un BCBA comenzará conociendo a su hijo mediante el juego, el refuerzo positivo, la observación y la conversación con usted. A partir de ese proceso, identificamos fortalezas, necesidades y metas recomendadas que ayudan a guiar un plan de tratamiento bien pensado.",
+      faq13Title: "Una vez aprobados los servicios, ¿cuándo comienzan las horas intensivas?",
+      faq13Text:
+        "Después de la aprobación, los servicios generalmente comienzan de manera gradual. A menudo empezamos con un horario más pequeño y aumentamos con el tiempo para que su hijo se sienta cómodo con la estructura y su familia pueda adaptarse a un ritmo estable y de apoyo.",
+      faq14Title: "Si no tenemos beneficios de ABA, ¿podemos pagar de forma privada?",
+      faq14Text:
+        "Sí. Aceptamos familias con pago privado. Debido a que los programas completos de ABA pueden representar una inversión importante, también animamos a las familias a revisar opciones de cobertura con nuestro recurso de apoyo de seguros cuando eso pueda ser útil.",
     },
     careers: {
       eyebrow: "Carreras",
@@ -271,6 +438,11 @@ const translations = {
       note:
         "Este formulario abre su aplicación de correo con los detalles completos para que pueda enviar la consulta directamente.",
     },
+    intake: {
+      title: "Comience su formulario de admisión",
+      text:
+        "Puede completar el formulario de admisión aquí mismo para comenzar.",
+    },
     locations: {
       eyebrow: "Ubicaciones",
       title: "Áreas de servicio de Bloom Bridge ABA Services",
@@ -278,8 +450,6 @@ const translations = {
         "Agregue una o más ubicaciones de oficina o regiones de servicio para que las familias vean rápidamente dónde hay apoyo disponible.",
       office1Title: "Oficina Principal",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
-      mapTitle: "Encuéntrenos en el mapa",
-      directions: "Cómo llegar",
     },
     footer: {
       about:
@@ -297,11 +467,12 @@ const translations = {
     },
     language: { label: "Язык" },
     nav: {
+      partners: "Партнеры",
       services: "Услуги",
       about: "О нас",
-      process: "Процесс",
       careers: "Карьера",
       contact: "Контакты",
+      faq: "Частые вопросы",
     },
     hero: {
       eyebrow: "Bloom Bridge ABA Services",
@@ -309,6 +480,7 @@ const translations = {
       text:
         "Мы предоставляем индивидуальные услуги прикладного анализа поведения, помогая детям развивать важные навыки с помощью структурированной поддержки, партнерства с семьей и практичного плана терапии.",
       ctaPrimary: "Связаться с нами",
+      ctaIntake: "Начать анкету",
       ctaSecondary: "Наши локации",
       panelTitle: "Что могут ожидать семьи",
       assessmentLabel: "Оценка",
@@ -319,6 +491,39 @@ const translations = {
       collaborationText: "Поддержка родителей и постоянная коммуникация",
       quote:
         "Мы помогаем семьям понять следующий шаг, задать вопросы и уверенно начать получать поддержку.",
+    },
+    partners: {
+      eyebrow: "Партнеры",
+      title: "Работаем вместе, чтобы поддерживать детей в разных средах",
+      text:
+        "Мы ценим тесное сотрудничество с профессионалами, школами и общественными программами, которые помогают детям и семьям процветать.",
+      item1Label: "Медицина",
+      item1Title: "Педиатры и направляющие специалисты",
+      item1Text:
+        "Мы координируем работу с медицинскими и развивающими специалистами, чтобы семьи получали последовательную и компетентную поддержку.",
+      item2Label: "Образование",
+      item2Title: "Школы и программы раннего детства",
+      item2Text:
+        "Сотрудничество с учителями и школьными командами помогает детям переносить навыки в разные учебные среды.",
+      item3Label: "Сообщество",
+      item3Title: "Команды общественной поддержки",
+      item3Text:
+        "Мы работаем с общественными программами и семейными ресурсами, которые укрепляют повседневные рутины и участие.",
+      item4Label: "Семьи",
+      item4Title: "Партнерство с родителями и опекунами",
+      item4Text:
+        "Сотрудничество с семьей остается основой планирования терапии, отслеживания прогресса и долгосрочного успеха.",
+      featuredLabel: "Особый партнер",
+      featuredName: "Yevgeniya Peskova",
+      featuredCredentials:
+        "OTR/L · IBCLC · Практик функциональной медицины",
+      featuredText1:
+        "У Евгении есть степень магистра по трудотерапии, сертификат международного консультанта по грудному вскармливанию и практика в области функциональной медицины.",
+      featuredText2:
+        "Редкое сочетание ее специализаций помогает замечать связи, которые многие специалисты упускают: от короткой уздечки, затрудняющей кормление, до сенсорных трудностей, нарушающих сон, и гормонального дисбаланса, который может проявляться как родительское выгорание.",
+      featuredText3:
+        "Она более десяти лет специализируется на короткой уздечке и является создателем Oropelvicular Therapy™, зарегистрированной методики, которая описывает функциональную связь от рта через мышцы кора к тазовому дну. В буквальном смысле она написала об этом книгу.",
+      featuredCta: "Перейти на сайт",
     },
     services: {
       eyebrow: "Услуги",
@@ -353,24 +558,71 @@ const translations = {
     },
     about: {
       eyebrow: "О нас",
-      title: "Поддержка, основанная на доказательствах и эмпатии",
+      title: "Наша миссия и ценности",
+      tabAbout: "О нас",
+      tabTeam: "Наша команда",
+      tabFaq: "Частые вопросы",
+      caption: "Команда основателей Bloom Bridge ABA Services",
       text1:
-        "Bloom Bridge ABA Services строится вокруг простой идеи: значимый прогресс происходит, когда клинический опыт и семейное партнерство работают вместе. Мы сосредоточены на целях, которые важны в повседневной жизни: от общения и распорядка до уверенности и самостоятельности.",
+        "Bloom Bridge ABA была основана женщинами, которые понимают, как лично, так и профессионально, насколько непросто семье искать правильную поддержку. Собственный опыт, связанный с семейными потребностями, показал им, как трудно бывает найти ABA-услуги, которые действительно сочетают заботу, отзывчивость и внимание к ребенку.",
       text2:
-        "Каждый ребенок получает индивидуальный план, основанный на данных оценки, мнении опекунов и реалистичных приоритетах. Это делает поддержку не только эффективной, но и устойчивой для ежедневного использования.",
-    },
-    process: {
-      eyebrow: "Как это работает",
-      title: "Понятный процесс от первого звонка до постоянной поддержки",
-      step1Title: "Первичная консультация",
-      step1Text:
-        "Мы начинаем с разговора о потребностях вашего ребенка, ваших целях и том, какая поддержка будет наиболее полезной.",
-      step2Title: "Оценка и планирование",
-      step2Text:
-        "Мы проводим оценки и создаем план с четкими приоритетами, практическими стратегиями и измеримыми результатами.",
-      step3Title: "Терапия и сотрудничество с семьей",
-      step3Text:
-        "Постоянные услуги сочетают прямую поддержку, обучение опекунов и регулярные проверки, чтобы прогресс соответствовал реальной жизни.",
+        "Этот путь вдохновил их создать агентство, где родители чувствуют, что их слышат, направляют и поддерживают с самого первого разговора. Благодаря индивидуализированным ABA-услугам, основанным на доказательствах, Bloom Bridge ABA помогает семьям строить прочные мосты к развитию, самостоятельности и долгосрочному успеху.",
+      teamCard1Label: "Клиническое руководство",
+      teamCard1Title: "Опытный клинический директор",
+      teamCard1Text:
+        "Наш опытный клинический директор помогает обеспечивать высокое качество помощи, планирование терапии, супервизию и значимый прогресс для каждого ребенка и семьи.",
+      teamCard2Label: "Клиническая команда",
+      teamCard2Title: "BCBA, которые ведут с опытом и заботой",
+      teamCard2Text:
+        "Наши BCBA проводят оценку, разрабатывают программы, сотрудничают с семьями и обеспечивают постоянное клиническое сопровождение, чтобы поддержка оставалась индивидуальной и эффективной.",
+      teamCard3Label: "Прямая поддержка",
+      teamCard3Title: "Преданные RBT и BT",
+      teamCard3Text:
+        "Наши зарегистрированные бихевиоральные техники и бихевиоральные техники приносят в каждую сессию терпение, последовательность и заботу, помогая детям развивать навыки в повседневной жизни.",
+      faq1Title: "Я заинтересован в услугах. Какие следующие шаги?",
+      faq1Text:
+        "Вы можете начать с заполнения нашей анкеты, звонка нам или письма по электронной почте. Мы быстро свяжемся с вами, узнаем больше о вашем ребенке и обсудим, подходит ли наш клинический опыт вашей семье. Если да, мы сможем организовать первичную консультацию.",
+      faq2Title: "Принимаете ли вы страховку?",
+      faq2Text:
+        "Да. Мы работаем с основными частными страховыми планами и покрытием Medicaid для семей в штате Нью-Джерси. Льготы, требования к авторизации и детали покрытия зависят от плана, и мы можем помочь вам понять, чего ожидать до начала услуг.",
+      faq3Title: "Можете ли вы помочь разобраться со страховыми льготами?",
+      faq3Text:
+        "Да. Мы сотрудничаем со специалистом по страхованию, который может изучить ваш полис, объяснить, на какое возмещение можно рассчитывать, и помочь с вопросами предварительного одобрения, если этого требует ваш план.",
+      faq4Title: "С детьми какого возраста вы работаете?",
+      faq4Text:
+        "В основном мы поддерживаем маленьких детей, начиная примерно с 18 месяцев и до начальной школы. В некоторых случаях мы также продолжаем работать со старшими детьми в зависимости от их клинических потребностей и истории услуг.",
+      faq5Title: "Где вы предоставляете услуги?",
+      faq5Text:
+        "Услуги могут предоставляться в клинике и дома, в зависимости от потребностей ребенка, целей и плана поддержки.",
+      faq6Title: "Предоставляете ли вы занятия по выходным?",
+      faq6Text:
+        "Иногда, в зависимости от доступности терапевта. Большинство услуг предоставляется с понедельника по пятницу, но мы можем обсудить, доступны ли варианты на выходных для вашей семьи.",
+      faq7Title:
+        "Будете ли вы сотрудничать с другими специалистами моего ребенка и как долго обычно продолжаются услуги?",
+      faq7Text:
+        "Да. Мы приветствуем сотрудничество с эрготерапевтами, логопедами, школами и другими специалистами, участвующими в поддержке вашего ребенка. Продолжительность ABA-услуг различается, но интенсивная поддержка часто продолжается несколько лет и может сокращаться по мере того, как ребенок приобретает навыки и переходит в более самостоятельные условия.",
+      faq8Title: "Как вы определяете, какие цели нужно ставить для моего ребенка?",
+      faq8Text:
+        "Цели формируются из нескольких источников: нашей первоначальной оценки, разговоров с вашей семьей и прямого наблюдения за тем, как ребенок справляется с повседневными рутинами и окружающей средой. Мы уделяем внимание самым важным потребностям, одновременно развивая сильные стороны и практические семейные приоритеты.",
+      faq9Title:
+        "Двадцать-тридцать часов в неделю звучит как очень много терапии. Не слишком ли это для маленького ребенка?",
+      faq9Text:
+        "Мы понимаем, что такое количество часов сначала может казаться чрезмерным. Часы вводятся постепенно, а сами занятия строятся так, чтобы быть увлекательными, игровыми и естественными. Повседневные рутины, игра, приемы пищи и обучение в сообществе тоже могут быть частью развития навыков.",
+      faq10Title: "Моему ребенку только что поставили диагноз. Что делать дальше?",
+      faq10Text:
+        "Пожалуйста, свяжитесь с нами. Мы поможем вам разобраться в вариантах ABA, обсудим вопросы страхования и договоримся о встрече, чтобы познакомиться с вашей семьей и объяснить, как могут выглядеть первые шаги поддержки.",
+      faq11Title: "Как скоро после первой встречи может начаться оценка?",
+      faq11Text:
+        "Во многих случаях оценка может начаться примерно в течение двух недель. Сроки зависят от расписания и, при необходимости, от того, как быстро страховой план одобрит часы на проведение оценки.",
+      faq12Title: "Что происходит во время оценки?",
+      faq12Text:
+        "BCBA начинает знакомство с ребенком через игру, позитивное подкрепление, наблюдение и беседу с вами. На основе этого процесса мы определяем сильные стороны, потребности и рекомендуемые цели, которые помогают выстроить продуманный план терапии.",
+      faq13Title: "После одобрения услуг когда начинаются интенсивные часы?",
+      faq13Text:
+        "После одобрения услуги обычно начинаются постепенно. Мы часто стартуем с меньшего расписания и затем постепенно увеличиваем объем, чтобы ребенку было комфортно привыкать к структуре, а семья могла адаптироваться в поддерживающем темпе.",
+      faq14Title: "Если у нас нет льгот на ABA, можем ли мы оплачивать услуги частным образом?",
+      faq14Text:
+        "Да. Мы принимаем семьи с частной оплатой. Поскольку полные программы ABA могут быть значительным финансовым вложением, мы также рекомендуем семьям обсудить возможные варианты покрытия с нашим страховым ресурсом поддержки, если это может быть полезно.",
     },
     careers: {
       eyebrow: "Карьера",
@@ -416,6 +668,11 @@ const translations = {
       note:
         "Эта форма открывает вашу почтовую программу с заполненными данными, чтобы вы могли сразу отправить запрос.",
     },
+    intake: {
+      title: "Начните заполнение анкеты",
+      text:
+        "Вы можете заполнить анкету прямо здесь, чтобы начать.",
+    },
     locations: {
       eyebrow: "Локации",
       title: "Зоны обслуживания Bloom Bridge ABA Services",
@@ -423,8 +680,6 @@ const translations = {
         "Добавьте один или несколько офисов или регионов обслуживания, чтобы семьи могли быстро увидеть, где доступна поддержка.",
       office1Title: "Главный офис",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
-      mapTitle: "Найдите нас на карте",
-      directions: "Построить маршрут",
     },
     footer: {
       about:
@@ -511,3 +766,122 @@ if (contactForm) {
     window.location.href = mailtoUrl;
   });
 }
+
+const revealTargets = document.querySelectorAll(
+  ".hero-copy, .hero-card, .section-heading, .service-card, .step-card, .contact-card, .body-copy > *, .split-layout > div, .location-grid > *"
+);
+
+const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+const sectionAnchors = document.querySelectorAll(".hero, main .section");
+const mainSections = document.querySelectorAll(".hero, main > .section");
+
+revealTargets.forEach((element, index) => {
+  element.classList.add("reveal-item");
+  element.style.setProperty("--reveal-delay", `${Math.min(index % 6, 5) * 90}ms`);
+});
+
+function revealSection(section) {
+  if (!section) {
+    return;
+  }
+
+  const sectionItems = section.querySelectorAll(".reveal-item");
+  sectionItems.forEach((item, sectionIndex) => {
+    item.style.setProperty("--reveal-delay", `${Math.min(sectionIndex, 5) * 110}ms`);
+    item.classList.add("is-visible");
+  });
+}
+
+if (prefersReducedMotion || !("IntersectionObserver" in window)) {
+  revealTargets.forEach((element) => {
+    element.classList.add("is-visible");
+  });
+} else {
+  const revealObserver = new IntersectionObserver(
+    (entries, observer) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) {
+          return;
+        }
+
+        const section = entry.target.matches(".section, .hero")
+          ? entry.target
+          : entry.target.closest(".section, .hero");
+
+        if (section) {
+          revealSection(section);
+        } else {
+          entry.target.classList.add("is-visible");
+        }
+
+        observer.unobserve(entry.target);
+      });
+    },
+    {
+      threshold: 0.18,
+      rootMargin: "0px 0px -10% 0px",
+    }
+  );
+
+  sectionAnchors.forEach((section) => {
+    revealObserver.observe(section);
+  });
+}
+
+function revealHashTarget() {
+  const hash = window.location.hash;
+  if (!hash || hash === "#top") {
+    return;
+  }
+
+  const section = document.querySelector(hash);
+  revealSection(section);
+}
+
+function updateSectionFocus() {
+  const hash = window.location.hash;
+  const target = hash && hash !== "#top" ? document.querySelector(hash) : null;
+  const activeSection = target && target.matches(".hero, main > .section") ? target : null;
+
+  mainSections.forEach((section) => {
+    section.classList.toggle("is-section-active", section === activeSection);
+  });
+
+  document.body.classList.toggle("section-focus", Boolean(activeSection));
+
+  if (activeSection) {
+    revealSection(activeSection);
+    window.scrollTo({ top: 0, behavior: prefersReducedMotion ? "auto" : "smooth" });
+  }
+}
+
+function syncViewToHash() {
+  updateSectionFocus();
+  revealHashTarget();
+}
+
+const aboutTabs = document.querySelectorAll(".about-tab");
+const aboutPanels = document.querySelectorAll(".about-panel");
+
+function setAboutPanel(panelId) {
+  aboutTabs.forEach((tab) => {
+    const isActive = tab.dataset.aboutTab === panelId;
+    tab.classList.toggle("is-active", isActive);
+    tab.setAttribute("aria-selected", String(isActive));
+  });
+
+  aboutPanels.forEach((panel) => {
+    const isActive = panel.dataset.aboutPanel === panelId;
+    panel.classList.toggle("is-active", isActive);
+    panel.hidden = !isActive;
+  });
+}
+
+aboutTabs.forEach((tab) => {
+  tab.addEventListener("click", () => {
+    setAboutPanel(tab.dataset.aboutTab);
+  });
+});
+
+window.addEventListener("hashchange", syncViewToHash);
+syncViewToHash();
