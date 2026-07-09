@@ -101,6 +101,7 @@ const translations = {
       title: "Our Mission and Values",
       tabAbout: "About Us",
       tabTeam: "Our Team",
+      tabPartners: "Partners",
       tabFaq: "General FAQs",
       caption: "The founding team of Bloom Bridge ABA Services",
       text1:
@@ -182,6 +183,7 @@ const translations = {
       text:
         "Have questions or need guidance? Contact us to learn more about ABA therapy services, availability, and next steps for your family.",
       phone: "Phone",
+      fax: "Fax",
       email: "Email",
       hours: "Hours",
       hoursText: "Monday to Friday, 10:00 AM to 6:00 PM",
@@ -193,7 +195,7 @@ const translations = {
       email: "Email",
       emailPlaceholder: "name@email.com",
       phone: "Phone Number",
-      phonePlaceholder: "(732) 860-8100",
+      phonePlaceholder: "(732) 352-9400",
       subject: "Subject",
       subjectPlaceholder: "How can we help?",
       availability: "Availability",
@@ -212,6 +214,7 @@ const translations = {
       title: "Start Your Intake Form",
       text:
         "You can complete the intake form right here to get started.",
+      cta: "Open Intake Form",
     },
     locations: {
       eyebrow: "Locations",
@@ -331,6 +334,7 @@ const translations = {
       title: "Nuestra misión y valores",
       tabAbout: "Sobre nosotros",
       tabTeam: "Nuestro equipo",
+      tabPartners: "Socios",
       tabFaq: "Preguntas frecuentes",
       caption: "El equipo fundador de Bloom Bridge ABA Services",
       text1:
@@ -412,6 +416,7 @@ const translations = {
       text:
         "¿Tiene preguntas o necesita orientación? Contáctenos para obtener más información sobre los servicios de terapia ABA, la disponibilidad y los próximos pasos para su familia.",
       phone: "Teléfono",
+      fax: "Fax",
       email: "Correo electrónico",
       hours: "Horario",
       hoursText: "De lunes a viernes, de 10:00 AM a 6:00 PM",
@@ -423,7 +428,7 @@ const translations = {
       email: "Correo electrónico",
       emailPlaceholder: "nombre@correo.com",
       phone: "Número de teléfono",
-      phonePlaceholder: "(732) 860-8100",
+      phonePlaceholder: "(732) 352-9400",
       subject: "Asunto",
       subjectPlaceholder: "¿Cómo podemos ayudar?",
       availability: "Disponibilidad",
@@ -442,6 +447,7 @@ const translations = {
       title: "Comience su formulario de admisión",
       text:
         "Puede completar el formulario de admisión aquí mismo para comenzar.",
+      cta: "Abrir formulario",
     },
     locations: {
       eyebrow: "Ubicaciones",
@@ -561,6 +567,7 @@ const translations = {
       title: "Наша миссия и ценности",
       tabAbout: "О нас",
       tabTeam: "Наша команда",
+      tabPartners: "Партнеры",
       tabFaq: "Частые вопросы",
       caption: "Команда основателей Bloom Bridge ABA Services",
       text1:
@@ -642,6 +649,7 @@ const translations = {
       text:
         "Есть вопросы или нужна помощь? Свяжитесь с нами, чтобы узнать больше об ABA-терапии, доступности услуг и следующих шагах для вашей семьи.",
       phone: "Телефон",
+      fax: "Факс",
       email: "Эл. почта",
       hours: "Часы работы",
       hoursText: "С понедельника по пятницу, с 10:00 до 18:00",
@@ -653,7 +661,7 @@ const translations = {
       email: "Эл. почта",
       emailPlaceholder: "name@email.com",
       phone: "Номер телефона",
-      phonePlaceholder: "(732) 860-8100",
+      phonePlaceholder: "(732) 352-9400",
       subject: "Тема",
       subjectPlaceholder: "Чем мы можем помочь?",
       availability: "Доступность",
@@ -672,6 +680,7 @@ const translations = {
       title: "Начните заполнение анкеты",
       text:
         "Вы можете заполнить анкету прямо здесь, чтобы начать.",
+      cta: "Открыть анкету",
     },
     locations: {
       eyebrow: "Локации",
@@ -862,6 +871,7 @@ function syncViewToHash() {
 
 const aboutTabs = document.querySelectorAll(".about-tab");
 const aboutPanels = document.querySelectorAll(".about-panel");
+const aboutPanelLinks = document.querySelectorAll("[data-about-target]");
 
 function setAboutPanel(panelId) {
   aboutTabs.forEach((tab) => {
@@ -880,6 +890,12 @@ function setAboutPanel(panelId) {
 aboutTabs.forEach((tab) => {
   tab.addEventListener("click", () => {
     setAboutPanel(tab.dataset.aboutTab);
+  });
+});
+
+aboutPanelLinks.forEach((link) => {
+  link.addEventListener("click", () => {
+    setAboutPanel(link.dataset.aboutTarget);
   });
 });
 

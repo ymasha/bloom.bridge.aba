@@ -5,9 +5,14 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Bloom Bridge ABA Services</title>
     <meta
+      name="robots"
+      content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
+    />
+    <meta
       name="description"
       content="Compassionate ABA therapy services for children and families, with individualized support, parent collaboration, and practical care plans from Bloom Bridge ABA Services."
     />
+    <link rel="canonical" href="https://www.bloombridgeaba.com/" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -32,7 +37,8 @@
 
         <div class="nav-tools">
           <div class="header-contact" aria-label="Primary contact details">
-            <a href="tel:+17328608100">(732) 860-8100</a>
+            <a href="tel:+17323529400">Phone: (732) 352-9400</a>
+            <a href="tel:+17323529401">Fax: (732) 352-9401</a>
             <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
             <div class="social-links header-social">
               <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
@@ -59,8 +65,14 @@
           </div>
 
           <nav class="nav-links" aria-label="Primary navigation">
-            <a href="#about" data-i18n="nav.about">About</a>
-            <a href="#partners" data-i18n="nav.partners">Partners</a>
+            <div class="nav-dropdown">
+              <a class="nav-dropdown-toggle" href="#about" data-about-target="about-us" data-i18n="nav.about">About</a>
+              <div class="nav-dropdown-menu" aria-label="About submenu">
+                <a href="#about" data-about-target="about-us" data-i18n="about.tabAbout">About Us</a>
+                <a href="#about" data-about-target="our-team" data-i18n="about.tabTeam">Our Team</a>
+              </div>
+            </div>
+            <a href="#about" data-about-target="our-partners" data-i18n="nav.partners">Partners</a>
             <a href="#services" data-i18n="nav.services">Services</a>
             <a href="#careers" data-i18n="nav.careers">Careers</a>
             <a href="#contact" data-i18n="nav.contact">Contact</a>
@@ -119,30 +131,22 @@
       </section>
 
       <section class="section" id="about">
-        <div class="container split-layout">
+        <div class="container split-layout about-layout">
           <div class="about-intro">
             <p class="eyebrow" data-i18n="about.eyebrow">About</p>
-            <h2 data-i18n="about.title">Our Mission and Values</h2>
-            <div class="about-toggle" role="tablist" aria-label="About content sections">
-              <button class="about-tab is-active" type="button" role="tab" aria-selected="true" data-about-tab="about-us" data-i18n="about.tabAbout">
-                About Us
-              </button>
-              <button class="about-tab" type="button" role="tab" aria-selected="false" data-about-tab="our-team" data-i18n="about.tabTeam">
-                Our Team
-              </button>
-            </div>
-            <figure class="about-portrait">
-              <span class="portrait-doodle doodle-sun" aria-hidden="true"></span>
-              <span class="portrait-doodle doodle-flower" aria-hidden="true"></span>
-              <span class="portrait-doodle doodle-star" aria-hidden="true"></span>
-              <img src="founders-bloom-bridge.jpg" alt="Founders of Bloom Bridge ABA Services" />
-              <figcaption data-i18n="about.caption">The founding team of Bloom Bridge ABA Services</figcaption>
-            </figure>
           </div>
 
           <div class="about-panel-wrap">
             <div class="about-panel is-active" data-about-panel="about-us" role="tabpanel">
               <div class="body-copy">
+                <h2 class="about-panel-title" data-i18n="about.title">Our Mission and Values</h2>
+                <figure class="about-portrait">
+                  <span class="portrait-doodle doodle-sun" aria-hidden="true"></span>
+                  <span class="portrait-doodle doodle-flower" aria-hidden="true"></span>
+                  <span class="portrait-doodle doodle-star" aria-hidden="true"></span>
+                  <img src="founders-bloom-bridge.jpg" alt="Founders of Bloom Bridge ABA Services" />
+                  <figcaption data-i18n="about.caption">The founding team of Bloom Bridge ABA Services</figcaption>
+                </figure>
                 <p data-i18n="about.text1">
                   Bloom Bridge ABA was founded by women who understand, both personally and
                   professionally, how overwhelming it can feel when a family is searching for
@@ -160,6 +164,7 @@
             </div>
 
             <div class="about-panel" data-about-panel="our-team" role="tabpanel" hidden>
+              <h2 class="about-panel-title" data-i18n="about.tabTeam">Our Team</h2>
               <div class="card-grid about-team-grid">
                 <article class="service-card team-card">
                   <span class="partner-kicker" data-i18n="about.teamCard1Label">Clinical Leadership</span>
@@ -189,6 +194,47 @@
                   </p>
                 </article>
               </div>
+            </div>
+
+            <div class="about-panel" data-about-panel="our-partners" role="tabpanel" hidden>
+              <h2 class="about-panel-title" data-i18n="about.tabPartners">Partners</h2>
+              <article class="service-card featured-partner-card">
+                <img
+                  class="featured-partner-photo"
+                  src="yevgeniya-portrait.jpg"
+                  alt="Yevgeniya Peskova"
+                />
+                <div class="featured-partner-copy">
+                  <span class="partner-kicker" data-i18n="partners.featuredLabel">Featured Partner</span>
+                  <h3 data-i18n="partners.featuredName">Yevgeniya Peskova</h3>
+                  <p class="featured-partner-credentials" data-i18n="partners.featuredCredentials">
+                    OTR/L · IBCLC · Functional Medicine Practitioner
+                  </p>
+                  <p data-i18n="partners.featuredText1">
+                    Yevgeniya holds a Master's in Occupational Therapy, is an International
+                    Board Certified Lactation Consultant, and practices functional medicine.
+                  </p>
+                  <p data-i18n="partners.featuredText2">
+                    Her rare combination of specialties helps her identify connections many
+                    clinicians miss, from tongue tie that affects feeding, to sensory challenges
+                    that disrupt sleep, to hormone imbalances that can show up as parenting
+                    burnout.
+                  </p>
+                  <p data-i18n="partners.featuredText3">
+                    She has been a tongue-tie specialist for more than a decade and is the
+                    creator of Oropelvicular Therapy™, a trademarked framework that maps the
+                    functional connection from the mouth through the core and pelvic floor.
+                    She quite literally wrote the book on it.
+                  </p>
+                  <a
+                    class="button button-secondary featured-partner-link"
+                    href="https://totville.com/"
+                    target="_blank"
+                    rel="noreferrer"
+                    data-i18n="partners.featuredCta"
+                  >Visit Website</a>
+                </div>
+              </article>
             </div>
           </div>
         </div>
@@ -442,7 +488,11 @@
             <div class="contact-card contact-summary">
               <div class="contact-item">
                 <span data-i18n="contact.phone">Phone</span>
-                <a href="tel:+17328608100">(732) 860-8100</a>
+                <a href="tel:+17323529400">(732) 352-9400</a>
+              </div>
+              <div class="contact-item">
+                <span data-i18n="contact.fax">Fax</span>
+                <a href="tel:+17323529401">(732) 352-9401</a>
               </div>
               <div class="contact-item">
                 <span data-i18n="contact.email">Email</span>
@@ -484,7 +534,7 @@
               </label>
               <label>
                 <span data-i18n="form.phone">Phone Number</span>
-                <input type="tel" name="phone" placeholder="(732) 860-8100" data-i18n-placeholder="form.phonePlaceholder" />
+                <input type="tel" name="phone" placeholder="(732) 352-9400" data-i18n-placeholder="form.phonePlaceholder" />
               </label>
               <label>
                 <span data-i18n="form.subject">Subject</span>
@@ -585,7 +635,8 @@
         </div>
         <div>
           <p class="footer-label" data-i18n="footer.contactInfo">Contact Information</p>
-          <a href="tel:+17328608100">(732) 860-8100</a>
+          <a href="tel:+17323529400">Phone: (732) 352-9400</a>
+          <a href="tel:+17323529401">Fax: (732) 352-9401</a>
           <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
           <p data-i18n="footer.address">335 US Highway 9, Manalapan, NJ 07726</p>
           <div class="footer-social">
