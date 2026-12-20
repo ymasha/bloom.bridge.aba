@@ -2,8 +2,12 @@
 <html lang="en">
   <head>
     <meta charset="UTF-8" />
+    <meta name="format-detection" content="telephone=no" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Bloom Bridge ABA Services</title>
+    <link rel="icon" type="image/png" sizes="1254x1254" href="favicon.png" />
+    <link rel="icon" type="image/svg+xml" sizes="any" href="favicon.svg" />
+    <title>ABA Therapy in Manalapan, NJ | Bloom Bridge ABA Services</title>
+    <meta name="description" content="Bloom Bridge ABA Services in Manalapan, NJ: center-based, in-home and telehealth ABA therapy for children. We verify Horizon, Aetna, Cigna and NJ Medicaid insurance. Call (732) 352-9400." />
     <meta
       name="robots"
       content="index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1"
@@ -37,8 +41,8 @@
 
         <div class="nav-tools">
           <div class="header-contact" aria-label="Primary contact details">
-            <a href="tel:+17323529400">Phone: (732) 352-9400</a>
-            <a href="tel:+17323529401">Fax: (732) 352-9401</a>
+            <a href="tel:+17323529400"><span data-i18n="contact.phone">Phone</span>: (732) 352-9400</a>
+            <span><span data-i18n="contact.fax">Fax</span>: (732) 352-9401</span>
             <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
             <div class="social-links header-social">
               <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
@@ -57,9 +61,10 @@
             <label class="language-switcher" for="language-select">
               <span data-i18n="language.label">Language</span>
               <select id="language-select" aria-label="Select language">
-                <option value="en">English</option>
-                <option value="es">Español</option>
-                <option value="ru">Русский</option>
+                <option value="en">🇺🇸 English</option>
+                <option value="es">🇪🇸 Español</option>
+                <option value="ru">🇷🇺 Русский</option>
+                <option value="uk" lang="uk">🇺🇦 Українська</option>
               </select>
             </label>
           </div>
@@ -72,10 +77,11 @@
                 <a href="#about" data-about-target="our-team" data-i18n="about.tabTeam">Our Team</a>
               </div>
             </div>
-            <a href="#about" data-about-target="our-partners" data-i18n="nav.partners">Partners</a>
+            <a href="#partners" data-i18n="nav.partners">Partners</a>
             <a href="#services" data-i18n="nav.services">Services</a>
             <a href="#careers" data-i18n="nav.careers">Careers</a>
             <a href="#contact" data-i18n="nav.contact">Contact</a>
+            <a href="#insurance" data-i18n="about.insuranceTitle">Insurance</a>
             <a href="#faqs" data-i18n="nav.faq">General FAQs</a>
             <a
               class="nav-intake-link"
@@ -99,7 +105,7 @@
               and practical treatment planning.
             </p>
             <div class="hero-actions">
-              <a class="button button-primary" href="#contact" data-i18n="hero.ctaPrimary">Contact Us</a>
+              <a class="button button-primary" href="#intake" data-i18n="hero.ctaPrimary">Start Intake / Check Insurance</a>
               <a class="button button-secondary" href="#locations" data-i18n="hero.ctaSecondary">Our Locations</a>
             </div>
           </div>
@@ -240,6 +246,30 @@
         </div>
       </section>
 
+      <section class="section" id="insurance">
+        <div class="container">
+          <h2 data-i18n="about.insuranceTitle">Insurance</h2>
+          <p class="contact-copy" data-i18n="about.insuranceNote">We are in network with Horizon BCBSNJ, Aetna, and Cigna/Evernorth, and we accept NJ Medicaid. Some UnitedHealthcare plans are accepted out of network.</p>
+          <div class="insurance-grid">
+            <div>
+              <h3 data-i18n="about.insuranceIn">In network</h3>
+              <div class="insurance-logos">
+                <img src="insurance-horizon.png" alt="Horizon Blue Cross Blue Shield of New Jersey" />
+                <img src="insurance-cigna.svg" alt="Cigna Healthcare" />
+                <img src="insurance-aetna.svg" alt="Aetna" />
+              </div>
+            </div>
+            <div>
+              <h3 data-i18n="about.insuranceOut">Out of network</h3>
+              <div class="insurance-logos">
+                <img src="insurance-united.svg" alt="UnitedHealthcare" />
+              </div>
+            </div>
+          </div>
+          <a href="#contact" data-i18n="about.insuranceCheck">Contact us to check your plan and any prior authorization requirements.</a>
+        </div>
+      </section>
+
       <section class="section section-soft" id="faqs">
         <div class="container">
           <div class="section-heading">
@@ -257,12 +287,9 @@
             </article>
             <article class="service-card team-card faq-card">
               <h3 data-i18n="about.faq2Title">Do you take insurance?</h3>
-              <p data-i18n="about.faq2Text">
-                Yes. We work with major private insurance plans and Medicaid coverage for
-                families in New Jersey. Benefits, authorization requirements, and coverage
-                details can vary by plan, and we can help you understand what to expect
-                before services begin.
-              </p>
+              <p data-i18n="about.faq2Text">Yes. We are in network with Horizon BCBSNJ, Aetna, and Cigna/Evernorth, and we accept NJ Medicaid. Some UnitedHealthcare plans are accepted out of network. Send us your insurance card and we will verify your benefits and authorization requirements before services begin.</p>
+              <a class="insurance-link" href="#intake" data-i18n="about.faq2Cta">Check my insurance — send your card and we verify benefits for free.</a>
+              <p><a class="insurance-link" href="#insurance" data-i18n="about.insuranceLink">View accepted plans</a></p>
             </article>
             <article class="service-card team-card faq-card">
               <h3 data-i18n="about.faq4Title">What ages do you work with?</h3>
@@ -438,8 +465,7 @@
             <article class="service-card">
               <h3 data-i18n="services.item4Title">School &amp; Community Support</h3>
               <p data-i18n="services.item4Text">
-                Coordination and practical strategies that help children generalize skills
-                across settings.
+                Our staff can provide ABA services in private schools. We work with educators and families to help children use new skills in the classroom and out in the community.
               </p>
             </article>
           </div>
@@ -461,7 +487,7 @@
           <div class="contact-card">
             <div class="contact-item">
               <span data-i18n="careers.role1Label">Openings</span>
-              <p data-i18n="careers.role1Text">BCBA, RBT, Behavior Technician, and Clinical Support roles</p>
+              <p data-i18n="careers.role1Text">BCBA, RBT, and Behavior Technician</p>
             </div>
             <div class="contact-item">
               <span data-i18n="careers.role2Label">What We Value</span>
@@ -469,7 +495,7 @@
             </div>
             <div class="contact-item">
               <span data-i18n="careers.role3Label">How To Apply</span>
-              <p data-i18n="careers.role3Text">Send your resume and a short introduction to careers@bloombridgeaba.com</p>
+              <p><span data-i18n="careers.role3Text">Send your resume and a short introduction to</span> <a href="mailto:careers@bloombridgeaba.com">careers@bloombridgeaba.com</a></p>
             </div>
           </div>
         </div>
@@ -492,7 +518,7 @@
               </div>
               <div class="contact-item">
                 <span data-i18n="contact.fax">Fax</span>
-                <a href="tel:+17323529401">(732) 352-9401</a>
+                <div>(732) 352-9401</div>
               </div>
               <div class="contact-item">
                 <span data-i18n="contact.email">Email</span>
@@ -500,7 +526,7 @@
               </div>
               <div class="contact-item">
                 <span data-i18n="contact.hours">Hours</span>
-                <p data-i18n="contact.hoursText">Monday to Friday, 10:00 AM to 6:00 PM</p>
+                <p data-i18n="contact.hoursText">Monday to Friday, 11:00 AM to 7:00 PM</p>
               </div>
               <div class="contact-item">
                 <span data-i18n="contact.social">Social Media</span>
@@ -522,49 +548,13 @@
             </div>
           </div>
 
-          <form class="contact-card contact-form" id="contact-form">
-            <div class="form-grid">
-              <label>
-                <span data-i18n="form.name">Name</span>
-                <input type="text" name="name" placeholder="Your name" data-i18n-placeholder="form.namePlaceholder" required />
-              </label>
-              <label>
-                <span data-i18n="form.email">Email</span>
-                <input type="email" name="email" placeholder="name@email.com" data-i18n-placeholder="form.emailPlaceholder" required />
-              </label>
-              <label>
-                <span data-i18n="form.phone">Phone Number</span>
-                <input type="tel" name="phone" placeholder="(732) 352-9400" data-i18n-placeholder="form.phonePlaceholder" />
-              </label>
-              <label>
-                <span data-i18n="form.subject">Subject</span>
-                <input type="text" name="subject" placeholder="How can we help?" data-i18n-placeholder="form.subjectPlaceholder" />
-              </label>
-              <label class="full-width">
-                <span data-i18n="form.availability">Availability</span>
-                <select name="availability">
-                  <option value="morning" data-i18n="form.availabilityMorning">Morning</option>
-                  <option value="afternoon" data-i18n="form.availabilityAfternoon">Afternoon</option>
-                  <option value="evening" data-i18n="form.availabilityEvening">Evening</option>
-                  <option value="none" data-i18n="form.availabilityNone">No preference</option>
-                </select>
-              </label>
-              <label class="full-width">
-                <span data-i18n="form.message">Message</span>
-                <textarea
-                  name="message"
-                  rows="6"
-                  placeholder="Tell us a little about your child’s needs and how we can support your family."
-                  data-i18n-placeholder="form.messagePlaceholder"
-                  required
-                ></textarea>
-              </label>
-            </div>
-            <button class="button button-primary" type="submit" data-i18n="form.submit">Send Inquiry</button>
-            <p class="form-note" data-i18n="form.note">
-              This form opens your email app with the details filled in so you can send the inquiry directly.
-            </p>
-          </form>
+          <aside class="contact-card family-help">
+            <h3 data-i18n="help.start">Starting services</h3>
+            <p data-i18n="help.instructions">Use our CentralReach intake form to share information about your child. For questions about availability or how to send an insurance card, call our office.</p>
+            <a class="button button-primary" href="#intake" data-i18n="hero.ctaIntake">Start Intake Form</a>
+            <a class="help-phone" href="tel:+17323529400">(732) 352-9400</a>
+            <p class="email-warning" data-i18n="help.warning">Please use email for general questions only. Keep medical records, insurance cards and details about your child out of email.</p>
+          </aside>
 
         </div>
       </section>
@@ -585,6 +575,7 @@
               rel="noreferrer"
               data-i18n="intake.cta"
             >Open Intake Form</a>
+            <p><a class="insurance-link" href="#insurance" data-i18n="about.insuranceLink">View accepted plans</a></p>
             <div class="intake-frame-wrap">
               <iframe
                 class="intake-frame"
@@ -601,18 +592,26 @@
         <div class="container">
           <div class="section-heading">
             <p class="eyebrow" data-i18n="locations.eyebrow">Locations</p>
-            <h2 data-i18n="locations.title">Service areas for Bloom Bridge ABA Services</h2>
-            <p data-i18n="locations.text">
-              Add one or more office locations or service regions here so families can
-              quickly see where support is available.
-            </p>
+            <h2 data-i18n="locations.title">Our Manalapan center</h2>
+            <p data-i18n="locations.text">We offer ABA therapy at our Manalapan center, in homes and by telehealth across New Jersey. Call to check availability in your town.</p>
           </div>
 
           <div class="card-grid location-grid">
             <article class="service-card">
-              <h3 data-i18n="locations.office1Title">Main Office</h3>
+              <h3 data-i18n="locations.office1Title">Address</h3>
               <p data-i18n="locations.office1Text">335 US Highway 9<br />Manalapan, NJ 07726</p>
+              <h3 data-i18n="contact.hours">Hours</h3>
+              <p data-i18n="contact.hoursText">Monday to Friday, 11:00 AM to 7:00 PM</p>
+              <div class="location-actions">
+                <a class="button button-primary" data-i18n="locations.directions"
+                   href="https://www.google.com/maps/dir/?api=1&amp;destination=335+US+Highway+9%2C+Manalapan%2C+NJ+07726"
+                   target="_blank" rel="noopener noreferrer">Get directions</a>
+                <a href="tel:+17323529400">(732) 352-9400</a>
+              </div>
             </article>
+            <iframe class="location-map" title="Bloom Bridge ABA Services — 335 US Highway 9, Manalapan, NJ"
+              src="https://maps.google.com/maps?q=335+US+Highway+9%2C+Manalapan%2C+NJ+07726&amp;z=15&amp;output=embed"
+              loading="lazy" referrerpolicy="no-referrer-when-downgrade" allowfullscreen></iframe>
           </div>
         </div>
       </section>
@@ -629,16 +628,19 @@
         <div>
           <p class="footer-label" data-i18n="footer.quickLinks">Quick Links</p>
           <a href="#about" data-i18n="nav.about">About</a>
+          <a href="#partners" data-i18n="nav.partners">Partners</a>
+          <a href="#locations" data-i18n="locations.eyebrow">Locations</a>
           <a href="#services" data-i18n="nav.services">Services</a>
           <a href="#careers" data-i18n="nav.careers">Careers</a>
           <a href="#contact" data-i18n="nav.contact">Contact</a>
         </div>
         <div>
           <p class="footer-label" data-i18n="footer.contactInfo">Contact Information</p>
-          <a href="tel:+17323529400">Phone: (732) 352-9400</a>
-          <a href="tel:+17323529401">Fax: (732) 352-9401</a>
+          <a href="tel:+17323529400"><span data-i18n="contact.phone">Phone</span>: (732) 352-9400</a>
+          <span><span data-i18n="contact.fax">Fax</span>: (732) 352-9401</span>
           <a href="mailto:info@bloombridgeaba.com">info@bloombridgeaba.com</a>
           <p data-i18n="footer.address">335 US Highway 9, Manalapan, NJ 07726</p>
+          <p data-i18n="contact.hoursText">Monday to Friday, 11:00 AM to 7:00 PM</p>
           <div class="footer-social">
             <a href="https://www.facebook.com/share/1H48ToUAAL/?mibextid=wwXIfr" target="_blank" rel="noreferrer" aria-label="Facebook">
               <img class="social-icon" src="social-facebook-kids.png" alt="" aria-hidden="true" />
@@ -655,6 +657,9 @@
           </div>
         </div>
       </div>
+      <nav class="container policy-links" aria-label="HIPAA">
+        <a href="hipaa/HIPAA-Handbook-2026.pdf" data-i18n="help.hipaa">HIPAA Policy and Procedure Handbook 2026 (PDF)</a>
+      </nav>
     </footer>
 
     <script src="script.js"></script>

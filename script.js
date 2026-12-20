@@ -19,7 +19,7 @@ const translations = {
       title: "Compassionate ABA therapy and clear support for families.",
       text:
         "We provide individualized Applied Behavior Analysis services designed to help children build meaningful skills through structured care, family partnership, and practical treatment planning.",
-      ctaPrimary: "Contact Us",
+      ctaPrimary: "Start Intake / Check Insurance",
       ctaIntake: "Start Intake Form",
       ctaSecondary: "Our Locations",
       panelTitle: "What families can expect",
@@ -81,7 +81,7 @@ const translations = {
         "Collaborative coaching that helps families carry strategies into daily routines with confidence.",
       item4Title: "School & Community Support",
       item4Text:
-        "Coordination and practical strategies that help children generalize skills across settings.",
+        "Our staff can provide ABA services in private schools. We work with educators and families to help children use new skills in the classroom and out in the community.",
     },
     logos: {
       eyebrow: "Brand Concepts",
@@ -123,9 +123,16 @@ const translations = {
       faq1Title: "I'm interested in services. What are the next steps?",
       faq1Text:
         "You can start by completing our intake form, giving us a call, or sending us an email. We will follow up promptly, learn more about your child, and talk through whether our clinical experience is a strong fit for your family. If it is, we can schedule an initial consultation.",
+      insuranceTitle: "Insurance",
+      insuranceIn: "In network",
+      insuranceOut: "Out of network",
+      insuranceNote: "We are in network with Horizon BCBSNJ, Aetna, and Cigna/Evernorth, and we accept NJ Medicaid. Some UnitedHealthcare plans are accepted out of network.",
+      insuranceCheck: "Contact us to check your plan and any prior authorization requirements.",
+      insuranceLink: "View accepted plans",
       faq2Title: "Do you take insurance?",
       faq2Text:
-        "Yes. We work with major private insurance plans and Medicaid coverage for families in New Jersey. Benefits, authorization requirements, and coverage details can vary by plan, and we can help you understand what to expect before services begin.",
+        "Yes. We are in network with Horizon BCBSNJ, Aetna, and Cigna/Evernorth, and we accept NJ Medicaid. Some UnitedHealthcare plans are accepted out of network. Send us your insurance card and we will verify your benefits and authorization requirements before services begin.",
+      faq2Cta: "Check my insurance — send your card and we verify benefits for free.",
       faq3Title: "Can you help us understand our insurance benefits?",
       faq3Text:
         "Yes. We work with an insurance specialist who can review your policy, explain what reimbursement may look like, and help with pre-authorization requirements when your plan calls for them.",
@@ -171,11 +178,11 @@ const translations = {
       text:
         "We are always interested in connecting with compassionate professionals who care deeply about evidence-based support, collaboration, and meaningful progress for children.",
       role1Label: "Openings",
-      role1Text: "BCBA, RBT, Behavior Technician, and Clinical Support roles",
+      role1Text: "BCBA, RBT, and Behavior Technician",
       role2Label: "What We Value",
       role2Text: "Compassion, teamwork, communication, and high-quality care",
       role3Label: "How To Apply",
-      role3Text: "Send your resume and a short introduction to careers@bloombridgeaba.com",
+      role3Text: "Send your resume and a short introduction to",
     },
     contact: {
       eyebrow: "Contact",
@@ -186,29 +193,15 @@ const translations = {
       fax: "Fax",
       email: "Email",
       hours: "Hours",
-      hoursText: "Monday to Friday, 10:00 AM to 6:00 PM",
+      hoursText: "Monday to Friday, 11:00 AM to 7:00 PM",
       social: "Social Media",
     },
-    form: {
-      name: "Name",
-      namePlaceholder: "Your name",
-      email: "Email",
-      emailPlaceholder: "name@email.com",
-      phone: "Phone Number",
-      phonePlaceholder: "(732) 352-9400",
-      subject: "Subject",
-      subjectPlaceholder: "How can we help?",
-      availability: "Availability",
-      availabilityMorning: "Morning",
-      availabilityAfternoon: "Afternoon",
-      availabilityEvening: "Evening",
-      availabilityNone: "No preference",
-      message: "Message",
-      messagePlaceholder:
-        "Tell us a little about your child's needs and how we can support your family.",
-      submit: "Send Inquiry",
-      note:
-        "This form opens your email app with the details filled in so you can send the inquiry directly.",
+    help: {
+      "hipaa": "HIPAA Policy and Procedure Handbook 2026 (PDF)",
+      "start": "Starting services",
+      "instructions": "Use our CentralReach intake form to share information about your child. For questions about availability or how to send an insurance card, call our office.",
+      "warning": "Please use email for general questions only. Keep medical records, insurance cards and details about your child out of email.",
+      "home": "Back to home"
     },
     intake: {
       title: "Start Your Intake Form",
@@ -218,10 +211,10 @@ const translations = {
     },
     locations: {
       eyebrow: "Locations",
-      title: "Service areas for Bloom Bridge ABA Services",
-      text:
-        "Add one or more office locations or service regions here so families can quickly see where support is available.",
-      office1Title: "Main Office",
+      title: "Our Manalapan center",
+      text: "We offer ABA therapy at our Manalapan center, in homes and by telehealth across New Jersey. Call to check availability in your town.",
+      office1Title: "Address",
+      directions: "Get directions",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
     },
     footer: {
@@ -243,7 +236,7 @@ const translations = {
       partners: "Socios",
       services: "Servicios",
       about: "Nosotros",
-      careers: "Carreras",
+      careers: "Empleo",
       contact: "Contacto",
       faq: "Preguntas frecuentes",
     },
@@ -252,7 +245,7 @@ const translations = {
       title: "Terapia ABA compasiva y apoyo claro para las familias.",
       text:
         "Brindamos servicios individualizados de Análisis Conductual Aplicado para ayudar a los niños a desarrollar habilidades significativas mediante atención estructurada, colaboración familiar y planes de tratamiento prácticos.",
-      ctaPrimary: "Contáctenos",
+      ctaPrimary: "Iniciar admisión / Verificar seguro",
       ctaIntake: "Comenzar formulario",
       ctaSecondary: "Ubicaciones",
       panelTitle: "Lo que las familias pueden esperar",
@@ -314,7 +307,7 @@ const translations = {
         "Orientación colaborativa que ayuda a las familias a aplicar estrategias en las rutinas diarias con confianza.",
       item4Title: "Apoyo Escolar y Comunitario",
       item4Text:
-        "Coordinación y estrategias prácticas que ayudan a los niños a generalizar habilidades en distintos entornos.",
+        "Nuestro equipo puede brindar servicios de ABA en escuelas privadas. Trabajamos con docentes y familias para ayudar a los niños a aplicar sus nuevas habilidades en el aula y en la comunidad.",
     },
     logos: {
       eyebrow: "Conceptos de Marca",
@@ -356,9 +349,16 @@ const translations = {
       faq1Title: "Estoy interesado en los servicios. ¿Cuáles son los siguientes pasos?",
       faq1Text:
         "Puede comenzar completando nuestro formulario de admisión, llamándonos o enviándonos un correo electrónico. Le responderemos rápidamente, aprenderemos más sobre su hijo y hablaremos sobre si nuestra experiencia clínica es una buena opción para su familia. Si es así, podemos programar una consulta inicial.",
+      insuranceTitle: "Seguros",
+      insuranceIn: "Dentro de la red",
+      insuranceOut: "Fuera de la red",
+      insuranceNote: "Formamos parte de la red de Horizon BCBSNJ, Aetna y Cigna/Evernorth, y aceptamos Medicaid de Nueva Jersey. Aceptamos algunos planes de UnitedHealthcare fuera de la red.",
+      insuranceCheck: "Contáctenos para verificar su plan y los requisitos de autorización previa.",
+      insuranceLink: "Ver planes aceptados",
       faq2Title: "¿Aceptan seguro?",
       faq2Text:
-        "Sí. Trabajamos con los principales seguros privados y con la cobertura de Medicaid para familias en Nueva Jersey. Los beneficios, los requisitos de autorización y los detalles de cobertura pueden variar según el plan, y podemos ayudarle a entender qué esperar antes de comenzar los servicios.",
+        "Sí. Formamos parte de la red de Horizon BCBSNJ, Aetna y Cigna/Evernorth, y aceptamos Medicaid de Nueva Jersey. Aceptamos algunos planes de UnitedHealthcare fuera de la red. Envíenos su tarjeta de seguro y verificaremos su cobertura y los requisitos de autorización antes de comenzar los servicios.",
+      faq2Cta: "Verificar mi seguro — envíenos su tarjeta y verificaremos su cobertura gratis.",
       faq3Title: "¿Pueden ayudarnos a entender nuestros beneficios de seguro?",
       faq3Text:
         "Sí. Trabajamos con un especialista en seguros que puede revisar su póliza, explicar cómo podría ser el reembolso y ayudar con los requisitos de preautorización cuando su plan lo solicite.",
@@ -399,16 +399,16 @@ const translations = {
         "Sí. Aceptamos familias con pago privado. Debido a que los programas completos de ABA pueden representar una inversión importante, también animamos a las familias a revisar opciones de cobertura con nuestro recurso de apoyo de seguros cuando eso pueda ser útil.",
     },
     careers: {
-      eyebrow: "Carreras",
+      eyebrow: "Empleo",
       title: "Desarrolle una carrera que ayude a niños y familias a prosperar",
       text:
         "Siempre nos interesa conectar con profesionales compasivos que valoran el apoyo basado en evidencia, la colaboración y el progreso significativo para los niños.",
       role1Label: "Vacantes",
-      role1Text: "Puestos para BCBA, RBT, técnico conductual y apoyo clínico",
+      role1Text: "Puestos para BCBA, RBT y técnico conductual",
       role2Label: "Lo Que Valoramos",
       role2Text: "Compasión, trabajo en equipo, comunicación y atención de alta calidad",
       role3Label: "Cómo Postular",
-      role3Text: "Envíe su currículum y una breve presentación a careers@bloombridgeaba.com",
+      role3Text: "Envíe su currículum y una breve presentación a",
     },
     contact: {
       eyebrow: "Contacto",
@@ -419,29 +419,15 @@ const translations = {
       fax: "Fax",
       email: "Correo electrónico",
       hours: "Horario",
-      hoursText: "De lunes a viernes, de 10:00 AM a 6:00 PM",
+      hoursText: "De lunes a viernes, de 11:00 AM a 7:00 PM",
       social: "Redes Sociales",
     },
-    form: {
-      name: "Nombre",
-      namePlaceholder: "Su nombre",
-      email: "Correo electrónico",
-      emailPlaceholder: "nombre@correo.com",
-      phone: "Número de teléfono",
-      phonePlaceholder: "(732) 352-9400",
-      subject: "Asunto",
-      subjectPlaceholder: "¿Cómo podemos ayudar?",
-      availability: "Disponibilidad",
-      availabilityMorning: "Mañana",
-      availabilityAfternoon: "Tarde",
-      availabilityEvening: "Noche",
-      availabilityNone: "Sin preferencia",
-      message: "Mensaje",
-      messagePlaceholder:
-        "Cuéntenos un poco sobre las necesidades de su hijo y cómo podemos apoyar a su familia.",
-      submit: "Enviar consulta",
-      note:
-        "Este formulario abre su aplicación de correo con los detalles completos para que pueda enviar la consulta directamente.",
+    help: {
+      "hipaa": "Manual de políticas y procedimientos de HIPAA 2026 (PDF en inglés)",
+      "start": "Comenzar los servicios",
+      "instructions": "Use el formulario de admisión de CentralReach para compartir información sobre su hijo. Llámenos para consultar la disponibilidad o cómo enviar su tarjeta de seguro.",
+      "warning": "Use el correo electrónico solo para preguntas generales. No envíe historiales médicos, tarjetas de seguro ni datos de su hijo por correo electrónico.",
+      "home": "Volver al inicio"
     },
     intake: {
       title: "Comience su formulario de admisión",
@@ -451,10 +437,10 @@ const translations = {
     },
     locations: {
       eyebrow: "Ubicaciones",
-      title: "Áreas de servicio de Bloom Bridge ABA Services",
-      text:
-        "Agregue una o más ubicaciones de oficina o regiones de servicio para que las familias vean rápidamente dónde hay apoyo disponible.",
-      office1Title: "Oficina Principal",
+      title: "Nuestro centro en Manalapan",
+      text: "Ofrecemos terapia ABA en nuestro centro de Manalapan, a domicilio y por telesalud en Nueva Jersey. Llámenos para consultar la disponibilidad en su localidad.",
+      office1Title: "Dirección",
+      directions: "Cómo llegar",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
     },
     footer: {
@@ -485,7 +471,7 @@ const translations = {
       title: "Сострадательная ABA-терапия и понятная поддержка для семей.",
       text:
         "Мы предоставляем индивидуальные услуги прикладного анализа поведения, помогая детям развивать важные навыки с помощью структурированной поддержки, партнерства с семьей и практичного плана терапии.",
-      ctaPrimary: "Связаться с нами",
+      ctaPrimary: "Начать приём / Проверить страховку",
       ctaIntake: "Начать анкету",
       ctaSecondary: "Наши локации",
       panelTitle: "Что могут ожидать семьи",
@@ -547,7 +533,7 @@ const translations = {
         "Совместное обучение, которое помогает семьям уверенно применять стратегии в повседневных рутинах.",
       item4Title: "Поддержка в школе и сообществе",
       item4Text:
-        "Координация и практические стратегии, которые помогают детям переносить навыки в разные среды.",
+        "Наши специалисты могут проводить занятия по АВА-терапии в частных школах. Вместе с педагогами и семьями мы помогаем детям применять новые навыки на уроках и в повседневной жизни за пределами школы.",
     },
     logos: {
       eyebrow: "Концепции бренда",
@@ -589,9 +575,16 @@ const translations = {
       faq1Title: "Я заинтересован в услугах. Какие следующие шаги?",
       faq1Text:
         "Вы можете начать с заполнения нашей анкеты, звонка нам или письма по электронной почте. Мы быстро свяжемся с вами, узнаем больше о вашем ребенке и обсудим, подходит ли наш клинический опыт вашей семье. Если да, мы сможем организовать первичную консультацию.",
+      insuranceTitle: "Страховка",
+      insuranceIn: "В сети",
+      insuranceOut: "Вне сети",
+      insuranceNote: "Мы входим в сеть Horizon BCBSNJ, Aetna и Cigna/Evernorth и принимаем Medicaid штата Нью-Джерси. Мы также принимаем некоторые планы UnitedHealthcare вне сети.",
+      insuranceCheck: "Свяжитесь с нами, чтобы уточнить условия вашего плана и узнать, нужно ли предварительное одобрение.",
+      insuranceLink: "Посмотреть список планов",
       faq2Title: "Принимаете ли вы страховку?",
       faq2Text:
-        "Да. Мы работаем с основными частными страховыми планами и покрытием Medicaid для семей в штате Нью-Джерси. Льготы, требования к авторизации и детали покрытия зависят от плана, и мы можем помочь вам понять, чего ожидать до начала услуг.",
+        "Да. Мы входим в сеть Horizon BCBSNJ, Aetna и Cigna/Evernorth и принимаем Medicaid штата Нью-Джерси. Мы также принимаем некоторые планы UnitedHealthcare вне сети. Пришлите нам свою страховую карту, и до начала занятий мы проверим, какие услуги покрывает ваш план и требуется ли предварительное одобрение.",
+      faq2Cta: "Проверить мою страховку — пришлите нам страховую карту, и мы бесплатно проверим покрытие.",
       faq3Title: "Можете ли вы помочь разобраться со страховыми льготами?",
       faq3Text:
         "Да. Мы сотрудничаем со специалистом по страхованию, который может изучить ваш полис, объяснить, на какое возмещение можно рассчитывать, и помочь с вопросами предварительного одобрения, если этого требует ваш план.",
@@ -637,11 +630,11 @@ const translations = {
       text:
         "Мы всегда рады познакомиться с заботливыми специалистами, которые ценят поддержку, основанную на доказательствах, сотрудничество и значимый прогресс для детей.",
       role1Label: "Вакансии",
-      role1Text: "Роли BCBA, RBT, бихевиорального техника и клинической поддержки",
+      role1Text: "BCBA, RBT и бихевиоральный техник",
       role2Label: "Что мы ценим",
       role2Text: "Сострадание, командную работу, коммуникацию и качественную помощь",
       role3Label: "Как откликнуться",
-      role3Text: "Отправьте резюме и короткое письмо на careers@bloombridgeaba.com",
+      role3Text: "Отправьте резюме и короткое письмо на",
     },
     contact: {
       eyebrow: "Контакты",
@@ -652,29 +645,15 @@ const translations = {
       fax: "Факс",
       email: "Эл. почта",
       hours: "Часы работы",
-      hoursText: "С понедельника по пятницу, с 10:00 до 18:00",
+      hoursText: "С понедельника по пятницу, с 11:00 до 19:00",
       social: "Социальные сети",
     },
-    form: {
-      name: "Имя",
-      namePlaceholder: "Ваше имя",
-      email: "Эл. почта",
-      emailPlaceholder: "name@email.com",
-      phone: "Номер телефона",
-      phonePlaceholder: "(732) 352-9400",
-      subject: "Тема",
-      subjectPlaceholder: "Чем мы можем помочь?",
-      availability: "Доступность",
-      availabilityMorning: "Утро",
-      availabilityAfternoon: "День",
-      availabilityEvening: "Вечер",
-      availabilityNone: "Без предпочтений",
-      message: "Сообщение",
-      messagePlaceholder:
-        "Расскажите немного о потребностях вашего ребенка и о том, как мы можем поддержать вашу семью.",
-      submit: "Отправить запрос",
-      note:
-        "Эта форма открывает вашу почтовую программу с заполненными данными, чтобы вы могли сразу отправить запрос.",
+    help: {
+      "hipaa": "Руководство по правилам и процедурам HIPAA 2026 (PDF на английском языке)",
+      "start": "Как начать занятия",
+      "instructions": "Заполните анкету в CentralReach, чтобы сообщить нам сведения о ребёнке. Позвоните нам, чтобы узнать о свободных местах или о том, как передать страховую карту.",
+      "warning": "Используйте электронную почту только для общих вопросов. Не отправляйте по ней медицинские документы, страховые карты или сведения о ребёнке.",
+      "home": "На главную"
     },
     intake: {
       title: "Начните заполнение анкеты",
@@ -684,10 +663,10 @@ const translations = {
     },
     locations: {
       eyebrow: "Локации",
-      title: "Зоны обслуживания Bloom Bridge ABA Services",
-      text:
-        "Добавьте один или несколько офисов или регионов обслуживания, чтобы семьи могли быстро увидеть, где доступна поддержка.",
-      office1Title: "Главный офис",
+      title: "Наш центр в Маналапане",
+      text: "Мы проводим занятия по АВА-терапии в центре в Маналапане, на дому и онлайн в штате Нью-Джерси. Позвоните, чтобы узнать, доступны ли занятия в вашем городе.",
+      office1Title: "Адрес",
+      directions: "Как добраться",
       office1Text: "335 US Highway 9<br />Manalapan, NJ 07726",
     },
     footer: {
@@ -697,6 +676,190 @@ const translations = {
       contactInfo: "Контактная информация",
       address: "335 US Highway 9, Manalapan, NJ 07726",
     },
+  },
+  uk: {
+    "meta": {
+      "title": "Bloom Bridge ABA Services",
+      "description": "Індивідуальна АВА-терапія для дітей і підтримка родин у Маналапані, штат Нью-Джерсі. Заняття в центрі, удома й онлайн."
+    },
+    "language": {
+      "label": "Мова"
+    },
+    "nav": {
+      "partners": "Партнери",
+      "services": "Послуги",
+      "about": "Про нас",
+      "careers": "Вакансії",
+      "contact": "Контакти",
+      "faq": "Часті запитання"
+    },
+    "hero": {
+      "eyebrow": "Bloom Bridge ABA Services",
+      "title": "АВА-терапія з турботою про дітей і підтримкою для всієї родини",
+      "text": "Ми допомагаємо дітям опановувати важливі навички за допомогою прикладного аналізу поведінки (ABA). Разом із родиною складаємо індивідуальний план занять і добираємо вправи для повсякденного життя.",
+      "ctaPrimary": "Записатися / Перевірити страховку",
+      "ctaIntake": "Заповнити анкету",
+      "ctaSecondary": "Де нас знайти",
+      "panelTitle": "Чого очікувати родинам",
+      "assessmentLabel": "Оцінювання",
+      "assessmentText": "Визначаємо цілі та надаємо індивідуальні рекомендації",
+      "therapyLabel": "Терапія",
+      "therapyText": "Підтримуємо дитину вдома, у школі й у громаді",
+      "collaborationLabel": "Співпраця",
+      "collaborationText": "Консультуємо батьків і постійно підтримуємо зв’язок",
+      "quote": "Ми відповімо на ваші запитання, пояснимо наступні кроки й допоможемо розпочати заняття."
+    },
+    "partners": {
+      "eyebrow": "Партнери",
+      "title": "Разом підтримуємо дітей у різних середовищах",
+      "text": "Ми співпрацюємо з фахівцями, школами та місцевими організаціями, які допомагають вашій дитині.",
+      "item1Label": "Медицина",
+      "item1Title": "Педіатри та фахівці, які направляють дітей до нас",
+      "item1Text": "Узгоджуємо роботу з лікарями й фахівцями з розвитку дитини, щоб родини отримували послідовну підтримку.",
+      "item2Label": "Освіта",
+      "item2Title": "Школи й програми раннього розвитку",
+      "item2Text": "Спільна робота з педагогами допомагає дітям застосовувати навички в різних навчальних ситуаціях.",
+      "item3Label": "Громада",
+      "item3Title": "Місцеві служби підтримки",
+      "item3Text": "Співпрацюємо з місцевими організаціями, які допомагають родинам у повсякденному житті.",
+      "item4Label": "Родини",
+      "item4Title": "Співпраця з батьками й опікунами",
+      "item4Text": "Разом із родиною плануємо терапію, стежимо за прогресом і закріплюємо навички.",
+      "featuredLabel": "Наша партнерка",
+      "featuredName": "Євгенія Пескова",
+      "featuredCredentials": "OTR/L · IBCLC · Фахівчиня з функціональної медицини",
+      "featuredText1": "Євгенія має ступінь магістра ерготерапії, міжнародну сертифікацію консультантки з грудного вигодовування та практикує функціональну медицину.",
+      "featuredText2": "Поєднання цих спеціальностей допомагає їй помічати, як коротка вуздечка язика може ускладнювати годування, сенсорні труднощі — порушувати сон, а гормональні зміни — проявлятися як батьківське виснаження.",
+      "featuredText3": "Понад десять років Євгенія працює з короткою вуздечкою язика. Вона розробила методику Oropelvicular Therapy™, що описує функціональний зв’язок між ротовою порожниною, м’язами тулуба й тазового дна, та написала про це книжку.",
+      "featuredCta": "Перейти на сайт"
+    },
+    "services": {
+      "eyebrow": "Послуги",
+      "title": "АВА-терапія для щоденного розвитку дитини",
+      "text": "Допомагаємо родинам налагодити щоденні справи, розвивати спілкування й самостійність дитини та відстежувати її успіхи.",
+      "item1Title": "Оцінювання поведінки",
+      "item1Text": "Визначаємо сильні сторони дитини, труднощі та подальші кроки.",
+      "item2Title": "Індивідуальна АВА-терапія",
+      "item2Text": "На заняттях працюємо над спілкуванням, соціальними та побутовими навичками й поведінкою.",
+      "item3Title": "Навчання для батьків та опікунів",
+      "item3Text": "Разом відпрацьовуємо прийоми, які родина зможе впевнено застосовувати щодня.",
+      "item4Title": "Підтримка в школі та громаді",
+      "item4Text": "Наші фахівці можуть проводити заняття з АВА-терапії у приватних школах. Разом із педагогами й родинами ми допомагаємо дітям застосовувати нові навички на уроках і в повсякденному житті поза школою."
+    },
+    "logos": {
+      "eyebrow": "Варіанти логотипа",
+      "title": "Три варіанти логотипа Bloom Bridge",
+      "text": "Порівняйте стилі, щоб вибрати найкращий варіант.",
+      "option1Title": "Варіант 1",
+      "option1Text": "Класичний рукописний шрифт, квітка та міст.",
+      "option2Title": "Варіант 2",
+      "option2Text": "Сучасний лаконічний дизайн із мостом, сонцем і лінією води.",
+      "option3Title": "Варіант 3",
+      "option3Text": "Обраний варіант зберігає яскраві кольори й добре виглядає на сайті."
+    },
+    "about": {
+      "eyebrow": "Про нас",
+      "title": "Наша місія та цінності",
+      "tabAbout": "Про нас",
+      "tabTeam": "Наша команда",
+      "tabPartners": "Партнери",
+      "tabFaq": "Часті запитання",
+      "caption": "Засновниці Bloom Bridge ABA Services",
+      "text1": "Засновниці Bloom Bridge ABA з особистого й професійного досвіду знають, як непросто родині знайти потрібну підтримку. Вони самі шукали для своїх близьких фахівців з АВА-терапії, які б уважно ставилися до потреб дитини й чуйно реагували на них.",
+      "text2": "Саме тому вони створили центр, де батьків слухають і підтримують із першої розмови. У Bloom Bridge ABA ми добираємо для кожної дитини науково обґрунтовані методи АВА-терапії, щоб допомогти їй розвиватися, ставати самостійнішою та зберігати набуті навички.",
+      "teamCard1Label": "Клінічне керівництво",
+      "teamCard1Title": "Досвідчене керівництво клінічної команди",
+      "teamCard1Text": "Клінічний директор відповідає за якість послуг, планування терапії, супервізію та підтримку команди.",
+      "teamCard2Label": "Клінічна команда",
+      "teamCard2Title": "Сертифіковані поведінкові аналітики (BCBA)",
+      "teamCard2Text": "Наші аналітики проводять оцінювання, розробляють програми, співпрацюють із родинами та стежать за перебігом терапії.",
+      "teamCard3Label": "Робота з дітьми",
+      "teamCard3Title": "Фахівці з поведінкової терапії (RBT і BT)",
+      "teamCard3Text": "Наші фахівці терпляче й послідовно допомагають дітям опановувати повсякденні навички та з увагою ставляться до кожної дитини.",
+      "faq1Title": "Мене цікавлять ваші послуги. З чого почати?",
+      "faq1Text": "Заповніть анкету, зателефонуйте або напишіть нам. Ми невдовзі зв’яжемося з вами, щоб дізнатися більше про дитину й обговорити, чи відповідає наш досвід потребам вашої родини. Якщо так, домовимося про першу консультацію.",
+      "insuranceTitle": "Медичне страхування",
+      "insuranceIn": "У мережі",
+      "insuranceOut": "Поза мережею",
+      "insuranceNote": "Ми входимо до мереж Horizon BCBSNJ, Aetna та Cigna/Evernorth і приймаємо NJ Medicaid. Поза мережею приймаємо лише деякі плани UnitedHealthcare.",
+      "insuranceCheck": "Зв’яжіться з нами, щоб перевірити страхове покриття та з’ясувати, чи потрібне попереднє погодження.",
+      "insuranceLink": "Переглянути страхові плани",
+      "faq2Title": "Чи приймаєте ви медичну страховку?",
+      "faq2Text": "Так. Ми входимо до мереж Horizon BCBSNJ, Aetna та Cigna/Evernorth і приймаємо NJ Medicaid. Поза мережею приймаємо лише деякі плани UnitedHealthcare. Передайте нам страхову картку, і до початку занять ми перевіримо, які послуги покриває ваш план і чи потрібне попереднє погодження.",
+      "faq2Cta": "Перевірити страховку — передайте нам страхову картку, і ми безкоштовно перевіримо покриття.",
+      "faq3Title": "Чи допоможете ви розібратися зі страховим покриттям?",
+      "faq3Text": "Так. Наш фахівець зі страхування може переглянути ваш поліс, пояснити умови відшкодування та допомогти з попереднім погодженням, якщо цього вимагає ваш план.",
+      "faq4Title": "З дітьми якого віку ви працюєте?",
+      "faq4Text": "Зазвичай ми працюємо з дітьми від півтора року до закінчення початкової школи. Іноді продовжуємо заняття зі старшими дітьми з огляду на їхні потреби та попередню терапію.",
+      "faq5Title": "Де проходять заняття?",
+      "faq5Text": "Залежно від потреб дитини, цілей і плану терапії заняття можуть проходити в центрі та вдома.",
+      "faq6Title": "Чи проводите ви заняття у вихідні?",
+      "faq6Text": "Іноді, якщо фахівці мають вільний час. Зазвичай заняття проходять із понеділка до п’ятниці. Ми можемо обговорити можливість занять у вихідні.",
+      "faq7Title": "Чи співпрацюєте ви з іншими фахівцями дитини та скільки зазвичай триває терапія?",
+      "faq7Text": "Так, ми співпрацюємо з ерготерапевтами, логопедами, школами й іншими фахівцями дитини. Тривалість терапії індивідуальна. Інтенсивна підтримка часто триває кілька років. Коли дитина опановує навички й стає самостійнішою, кількість занять можна зменшити.",
+      "faq8Title": "Як ви визначаєте цілі занять для моєї дитини?",
+      "faq8Text": "Ми спираємося на початкове оцінювання, розмови з родиною та спостереження за дитиною в різних повсякденних ситуаціях. Враховуємо її сильні сторони, найважливіші потреби й пріоритети родини.",
+      "faq9Title": "Чи не забагато для маленької дитини 20–30 годин занять на тиждень?",
+      "faq9Text": "Розуміємо, що спочатку така кількість годин може лякати. Ми збільшуємо тривалість занять поступово. Дитина вчиться через гру, під час їжі, щоденних справ і занять поза домом.",
+      "faq10Title": "Нашій дитині щойно встановили діагноз. Що робити далі?",
+      "faq10Text": "Зв’яжіться з нами. Ми розповімо про варіанти АВА-терапії, обговоримо страхування й домовимося про зустріч, щоб разом визначити перші кроки.",
+      "faq11Title": "Як швидко після першої зустрічі можна розпочати оцінювання?",
+      "faq11Text": "Часто оцінювання можна розпочати протягом двох тижнів. Терміни залежать від розкладу та від того, як швидко страхова компанія погодить години оцінювання, якщо це потрібно.",
+      "faq12Title": "Як проходить оцінювання?",
+      "faq12Text": "Поведінковий аналітик (BCBA) знайомиться з дитиною через гру, використовує позитивне підкріплення, спостерігає та розмовляє з вами. Так ми визначаємо сильні сторони й потреби дитини та рекомендуємо цілі для плану терапії.",
+      "faq13Title": "Коли після погодження послуг починаються інтенсивні заняття?",
+      "faq13Text": "Зазвичай починаємо з меншої кількості годин і поступово її збільшуємо. Це дає дитині час звикнути до занять, а родині — пристосуватися до нового розкладу.",
+      "faq14Title": "Чи можна оплачувати заняття самостійно, якщо страховка не покриває АВА-терапію?",
+      "faq14Text": "Так, ви можете оплачувати заняття самостійно. Повна програма може коштувати дорого, тому радимо також обговорити можливі варіанти покриття з нашим фахівцем зі страхування."
+    },
+    "careers": {
+      "eyebrow": "Вакансії",
+      "title": "Допомагайте дітям і родинам розвиватися разом із нами",
+      "text": "Ми раді знайомству з чуйними фахівцями, які цінують командну роботу, спираються на наукові дані й прагнуть допомагати дітям досягати важливих для них цілей.",
+      "role1Label": "Відкриті вакансії",
+      "role1Text": "Поведінковий аналітик (BCBA), зареєстрований фахівець із поведінкової терапії (RBT) і фахівець із поведінкової терапії (BT)",
+      "role2Label": "Що ми цінуємо",
+      "role2Text": "Чуйність, командну роботу, відкрите спілкування та високу якість послуг",
+      "role3Label": "Як подати заявку",
+      "role3Text": "Надішліть резюме й коротку розповідь про себе на адресу"
+    },
+    "contact": {
+      "eyebrow": "Контакти",
+      "title": "Ми готові допомогти",
+      "text": "Маєте запитання? Зв’яжіться з нами, щоб дізнатися про АВА-терапію, наявність вільних місць і подальші кроки для вашої родини.",
+      "phone": "Телефон",
+      "fax": "Факс",
+      "email": "Електронна пошта",
+      "hours": "Години роботи",
+      "hoursText": "З понеділка до п’ятниці, з 11:00 до 19:00",
+      "social": "Соціальні мережі"
+    },
+    "help": {
+      "hipaa": "Посібник із політик і процедур HIPAA 2026 (PDF англійською мовою)",
+      "start": "Як розпочати заняття",
+      "instructions": "Заповніть анкету в CentralReach, щоб надати інформацію про дитину. Зателефонуйте нам, щоб дізнатися про вільні місця або як передати страхову картку.",
+      "warning": "Використовуйте електронну пошту лише для загальних запитань. Не надсилайте нею медичні документи, страхові картки чи відомості про дитину.",
+      "home": "На головну"
+    },
+    "intake": {
+      "title": "Анкета для запису",
+      "text": "Щоб розпочати, заповніть анкету на цій сторінці.",
+      "cta": "Відкрити анкету"
+    },
+    "locations": {
+      "eyebrow": "Де нас знайти",
+      "title": "Наш центр у Маналапані",
+      "text": "Ми проводимо заняття з АВА-терапії в центрі в Маналапані, а також удома й онлайн у штаті Нью-Джерсі. Зателефонуйте, щоб дізнатися, чи доступні послуги у вашому місті.",
+      "office1Title": "Адреса",
+      "directions": "Прокласти маршрут",
+      "office1Text": "335 US Highway 9<br />Manalapan, NJ 07726"
+    },
+    "footer": {
+      "about": "АВА-терапія для дітей і підтримка родин із турботою та опорою на наукові дані.",
+      "quickLinks": "Швидкі посилання",
+      "contactInfo": "Контактна інформація",
+      "address": "335 US Highway 9, Manalapan, NJ 07726"
+    }
   },
 };
 
@@ -727,54 +890,18 @@ function applyLanguage(language) {
     }
   });
 
-  document.querySelectorAll("[data-i18n-placeholder]").forEach((element) => {
-    const key = element.dataset.i18nPlaceholder;
-    const value = getValueByPath(dictionary, key);
-
-    if (typeof value === "string") {
-      element.setAttribute("placeholder", value);
-    }
-  });
-
+  languageSelect.setAttribute("aria-label", dictionary.language.label);
   languageSelect.value = language;
-  localStorage.setItem("bloomBridgeLanguage", language);
+  try { localStorage.setItem("bloomBridgeLanguage", language); } catch {}
 }
 
-const savedLanguage = localStorage.getItem("bloomBridgeLanguage");
+let savedLanguage;
+try { savedLanguage = localStorage.getItem("bloomBridgeLanguage"); } catch {}
 applyLanguage(savedLanguage && translations[savedLanguage] ? savedLanguage : "en");
 
 languageSelect.addEventListener("change", (event) => {
   applyLanguage(event.target.value);
 });
-
-const contactForm = document.querySelector("#contact-form");
-
-if (contactForm) {
-  contactForm.addEventListener("submit", (event) => {
-    event.preventDefault();
-
-    const formData = new FormData(contactForm);
-    const name = formData.get("name") || "";
-    const email = formData.get("email") || "";
-    const phone = formData.get("phone") || "";
-    const subject = formData.get("subject") || "Website inquiry";
-    const availability = formData.get("availability") || "";
-    const message = formData.get("message") || "";
-
-    const body = [
-      `Name: ${name}`,
-      `Email: ${email}`,
-      `Phone: ${phone}`,
-      `Availability: ${availability}`,
-      "",
-      "Message:",
-      `${message}`,
-    ].join("\n");
-
-    const mailtoUrl = `mailto:info@bloombridgeaba.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
-    window.location.href = mailtoUrl;
-  });
-}
 
 const revealTargets = document.querySelectorAll(
   ".hero-copy, .hero-card, .section-heading, .service-card, .step-card, .contact-card, .body-copy > *, .split-layout > div, .location-grid > *"

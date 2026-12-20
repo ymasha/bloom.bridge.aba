@@ -936,8 +936,26 @@ h3 {
   line-height: 1.7;
 }
 
-.location-grid p br {
-  content: "";
+.location-map {
+  width: 100%;
+  height: 100%;
+  min-height: 320px;
+  border: 0;
+  border-radius: var(--radius);
+}
+
+.location-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 1rem;
+  margin-top: 1.5rem;
+}
+
+.location-actions a[href^="tel"] {
+  color: var(--primary-deep);
+  font-weight: 800;
+  text-decoration: underline;
 }
 
 .site-footer {
@@ -1143,3 +1161,81 @@ h3 {
     transition: none;
   }
 }
+
+.insurance-grid {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  margin: 24px 0;
+}
+
+.insurance-grid > div {
+  background: white;
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  padding: 24px;
+  text-align: center;
+}
+
+.insurance-grid h3 {
+  color: var(--primary-deep);
+  margin: 0 0 18px;
+}
+
+.insurance-grid > div:last-child h3 {
+  color: #924518;
+}
+
+.insurance-logos {
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  gap: 18px;
+  overflow: hidden;
+}
+
+.insurance-logos img {
+  min-width: 0;
+  width: 180px;
+  height: 88px;
+  object-fit: contain;
+}
+
+.insurance-logos img[src$="horizon.png"] {
+  width: 220px;
+  object-fit: cover;
+}
+
+.insurance-logos img[src$="aetna.svg"] {
+  width: 128px;
+}
+
+.insurance-grid p {
+  margin: 12px auto 0;
+  max-width: 36ch;
+  line-height: 1.55;
+}
+
+#insurance a, .insurance-link {
+  color: var(--primary-deep);
+  text-decoration: underline;
+  text-underline-offset: 3px;
+}
+
+@media (max-width: 960px) {
+  .insurance-grid { grid-template-columns: 1fr; }
+}
+
+@media (max-width: 620px) {
+  .insurance-logos { flex-direction: column; }
+  .insurance-logos img { max-width: 100%; }
+}
+
+.family-help { align-self: start; line-height: 1.7; }
+.family-help a:not(.button), #careers a[href^="mailto"] {
+  color: var(--primary-deep); text-decoration: underline; text-underline-offset: 3px; overflow-wrap: anywhere;
+}
+.help-phone { display: block; margin-top: 1rem; font-weight: 800; }
+.email-warning { border-top: 1px solid var(--line); padding-top: 1rem; }
+.policy-links { display: flex; gap: 1rem 2rem; flex-wrap: wrap; margin-top: 2rem; padding-top: 1.3rem; border-top: 1px solid #ffffff40; }
+.policy-links a:hover { text-decoration: underline; }
